@@ -1,5 +1,6 @@
 // Editorial diagrams explain capabilities; they are not generated project results.
 export const illustrations = {
+ 'pixelfx-godot':{stages:[['palette','選效果與換色'],['timeline','對齊出招命中'],['sprites','烘焙圖集與節點']],summary:'選擇像素特效並調整節奏，再交付 Godot 素材；本站功能示意，非作者成果或技能實測。'},
  'orange-line-illustration':{stages:[['document','提煉文章的觀點'],['sketch','設計動作與橙色焦點'],['storyboard','選圖與投影片']],summary:'把文字觀點轉成一致的留白線條插圖；本站功能示意，非作者成果。'},
  'cc-blender-skill':{stages:[['brief','需求與真實尺寸'],['material','建模材質與打光'],['gameasset','看圖修正再交付']],summary:'串接 Blender 製作步驟，渲染檢查後依用途匯出；本站功能示意，非作者成果或執行結果。'},
  'image-to-sculpt':{stages:[['frames','核對照片與多視角'],['gameasset','分階段修出雕塑'],['frames','檢查圖與建模重播']],summary:'以原圖和多視角修整立體草模；本站功能示意，非作者成果。'},
