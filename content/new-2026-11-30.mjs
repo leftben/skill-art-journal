@@ -24,4 +24,3 @@ export const newArticles = [
     "imageAlt": "作者 README 的原始 pixelfx 特效蒙太奇：火焰、瀑布、傳送門與魔法；非本站生成或 Godot 實測"
   }
 ];
-
