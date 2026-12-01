@@ -1,5 +1,6 @@
 // Editorial diagrams explain capabilities; they are not generated project results.
 export const illustrations = {
+ 'svg-skills':{stages:[['brief','看清構圖與部件'],['sketch','重建向量路徑'],['iterate','渲染比對再修改']],summary:'依原圖或文字規劃可編輯部件，畫出真正 SVG 並看圖修正；本站功能示意，非作者成果或技能實測。'},
  'pixelfx-godot':{stages:[['palette','選效果與換色'],['timeline','對齊出招命中'],['sprites','烘焙圖集與節點']],summary:'選擇像素特效並調整節奏，再交付 Godot 素材；本站功能示意，非作者成果或技能實測。'},
  'orange-line-illustration':{stages:[['document','提煉文章的觀點'],['sketch','設計動作與橙色焦點'],['storyboard','選圖與投影片']],summary:'把文字觀點轉成一致的留白線條插圖；本站功能示意，非作者成果。'},
  'cc-blender-skill':{stages:[['brief','需求與真實尺寸'],['material','建模材質與打光'],['gameasset','看圖修正再交付']],summary:'串接 Blender 製作步驟，渲染檢查後依用途匯出；本站功能示意，非作者成果或執行結果。'},

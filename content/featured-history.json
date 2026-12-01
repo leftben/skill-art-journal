@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-10-25",
-    "version": "1.0",
-    "slugs": [
-      "diagram-design",
-      "garden-skills",
-      "taste-skill",
-      "pixel-style-poster",
-      "gimi-illustration"
-    ]
-  },
-  {
     "date": "2026-10-26",
     "version": "1.0",
     "slugs": [
@@ -327,6 +316,17 @@
       "impeccable",
       "ui-ux-pro-max",
       "pixelfx-godot"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "version": "1.0",
+    "slugs": [
+      "blender-agent-skills",
+      "sprite-gen",
+      "creator-generalist",
+      "claude-drawing",
+      "svg-skills"
     ]
   }
 ]

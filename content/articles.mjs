@@ -1,3 +1,4 @@
+import {newArticles as december1Articles} from './new-2026-12-01.mjs';
 import {newArticles as november30Articles} from './new-2026-11-30.mjs';
 import {newArticles as november26Articles} from './new-2026-11-26.mjs';
 import {newArticles as november25Articles} from './new-2026-11-25.mjs';
@@ -44,6 +45,7 @@ import {newArticles as newOctober28Articles} from './new-2026-10-28.mjs';
 import {newArticles as newOctober29Articles} from './new-2026-10-29.mjs';
 import {newArticles as newOctober30Articles} from './new-2026-10-30.mjs';
 export const articles = [
+ ...december1Articles,
  ...november30Articles,
  ...november26Articles,
  ...november25Articles,
@@ -449,6 +451,7 @@ export const articles = [
 applyUpdates(articles);
 
 export const assetSources = [
+ {file:'svg-skills-moon-flight.png',repo:'syi0808/svg-skills',url:'https://raw.githubusercontent.com/syi0808/svg-skills/61265b82d7800728a0c6521eb4cd89bc2b9451c2/examples/moon-flight/preview.png',title:'Yein Sung 原作 Moon Flight 火箭與月球插畫，SVG 渲染預覽；MIT，未修改，非本站生成或實測。',license:'MIT'},
 {"file":"pixelfx-godot-montage.gif","repo":"winkidney/pixelfx-godot","url":"https://raw.githubusercontent.com/winkidney/pixelfx-godot/88eeaaf3033987843265eb81f6061510c0dd664d/docs/readme/montage.gif","title":"作者 README 的原始 pixelfx 特效蒙太奇：火焰、瀑布、傳送門與魔法；非本站生成或 Godot 實測","license":"MIT"},
  {file:'cc-blender-desk-lamp.webp',repo:'RobLe3/cc-blender-skill',url:'https://raw.githubusercontent.com/RobLe3/cc-blender-skill/a2634b588e80265e796aa53f8ab178d75105c2af/plugin/skills/text-to-blender/assets/v1.1.0-validation/desk_lamp_emission.webp',title:'RobLe3 作者的 Blender 桌燈驗證圖：燈罩發光與桌面照明。v1.1.0 原作，MIT；非新版新作或本站實測。',license:'MIT'},
  {"file":"claude-blender-night.jpg","repo":"mromidev/claude-blender-skills","url":"https://raw.githubusercontent.com/mromidev/claude-blender-skills/567116bf3514ce0e469c2cb5cb04fa974fca217a/docs/img/night_final.jpg","title":"Mr omi 原作：Blender 夜城無人機短片畫面；示例使用第三方場景素材，素材不隨程式提供，詳見作者 README credits。非本站生成或實測。","license":"MIT"},
@@ -548,3 +551,6 @@ applyNovember26Updates(articles);
 
 import {applyNovember30Updates} from './updates-2026-11-30.mjs';
 applyNovember30Updates(articles);
+
+import {applyDecember1Updates} from './updates-2026-12-01.mjs';
+applyDecember1Updates(articles);
