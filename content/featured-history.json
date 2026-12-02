@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-10-26",
-    "version": "1.0",
-    "slugs": [
-      "3dicon",
-      "iart-motion-design",
-      "blender-agent-skills",
-      "mengto-illustration",
-      "scenario-skills"
-    ]
-  },
-  {
     "date": "2026-10-27",
     "version": "1.0",
     "slugs": [
@@ -327,6 +316,17 @@
       "creator-generalist",
       "claude-drawing",
       "svg-skills"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "version": "1.0",
+    "slugs": [
+      "anidoodle",
+      "brand-identity",
+      "sprite-stacking",
+      "blender-agent-skills",
+      "mengli-ip-system"
     ]
   }
 ]

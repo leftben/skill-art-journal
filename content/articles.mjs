@@ -1,3 +1,4 @@
+import {newArticles as december2Articles} from './new-2026-12-02.mjs';
 import {newArticles as december1Articles} from './new-2026-12-01.mjs';
 import {newArticles as november30Articles} from './new-2026-11-30.mjs';
 import {newArticles as november26Articles} from './new-2026-11-26.mjs';
@@ -45,6 +46,7 @@ import {newArticles as newOctober28Articles} from './new-2026-10-28.mjs';
 import {newArticles as newOctober29Articles} from './new-2026-10-29.mjs';
 import {newArticles as newOctober30Articles} from './new-2026-10-30.mjs';
 export const articles = [
+ ...december2Articles,
  ...december1Articles,
  ...november30Articles,
  ...november26Articles,
@@ -554,3 +556,6 @@ applyNovember30Updates(articles);
 
 import {applyDecember1Updates} from './updates-2026-12-01.mjs';
 applyDecember1Updates(articles);
+
+import {applyDecember2Updates} from './updates-2026-12-02.mjs';
+applyDecember2Updates(articles);
