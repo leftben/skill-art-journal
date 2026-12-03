@@ -1,5 +1,6 @@
 // Editorial diagrams explain capabilities; they are not generated project results.
 export const illustrations = {
+ 'pixel-worlds':{stages:[['dashboard','選定控制項'],['sprites','用數值驅動場景'],['frames','逐格看圖修正']],summary:'控制項的進度或狀態驅動像素場景；本站功能示意，非作者成果或實測。'},
  'mengli-ip-system':{stages:[['character','先確認原創角色'],['palette','固定服裝與主色'],['storyboard','延伸插畫與貼紙']],summary:'先固定角色錨點，再分批製作和檢查系列圖像；本站功能示意，非作者成果或實測。'},
  'svg-skills':{stages:[['brief','看清構圖與部件'],['sketch','重建向量路徑'],['iterate','渲染比對再修改']],summary:'依原圖或文字規劃可編輯部件，畫出真正 SVG 並看圖修正；本站功能示意，非作者成果或技能實測。'},
  'pixelfx-godot':{stages:[['palette','選效果與換色'],['timeline','對齊出招命中'],['sprites','烘焙圖集與節點']],summary:'選擇像素特效並調整節奏，再交付 Godot 素材；本站功能示意，非作者成果或技能實測。'},

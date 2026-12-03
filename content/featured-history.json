@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-10-27",
-    "version": "1.0",
-    "slugs": [
-      "brand-identity",
-      "diorama",
-      "ui-ux-pro-max",
-      "iart-motion-design",
-      "3dicon"
-    ]
-  },
-  {
     "date": "2026-10-28",
     "version": "1.0",
     "slugs": [
@@ -327,6 +316,17 @@
       "sprite-stacking",
       "blender-agent-skills",
       "mengli-ip-system"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "version": "1.0",
+    "slugs": [
+      "claude-blender-films",
+      "mengto-illustration",
+      "codixel",
+      "arjun-blender-skills",
+      "pixel-worlds"
     ]
   }
 ]

@@ -1,3 +1,4 @@
+import {newArticles as december3Articles} from './new-2026-12-03.mjs';
 import {newArticles as december2Articles} from './new-2026-12-02.mjs';
 import {newArticles as december1Articles} from './new-2026-12-01.mjs';
 import {newArticles as november30Articles} from './new-2026-11-30.mjs';
@@ -559,3 +560,7 @@ applyDecember1Updates(articles);
 
 import {applyDecember2Updates} from './updates-2026-12-02.mjs';
 applyDecember2Updates(articles);
+
+articles.unshift(...december3Articles);
+import {applyDecember3Updates} from './updates-2026-12-03.mjs';
+applyDecember3Updates(articles);
