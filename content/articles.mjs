@@ -564,3 +564,9 @@ applyDecember2Updates(articles);
 articles.unshift(...december3Articles);
 import {applyDecember3Updates} from './updates-2026-12-03.mjs';
 applyDecember3Updates(articles);
+
+import {newArticles as december4Articles} from "./new-2026-12-04.mjs";
+articles.unshift(...december4Articles);
+import {applyDecember4Updates} from "./updates-2026-12-04.mjs";
+applyDecember4Updates(articles);
+assetSources.push({"file":"line-art-walker.gif","repo":"JDhruv14/line-art-animation","url":"https://raw.githubusercontent.com/JDhruv14/line-art-animation/f9be468823ce9efa763be038dca1a90077d2404e/media/walker.gif","title":"Line-Art Animation 原作者的細線條人物行走動畫；MIT，非本站生成或實測","license":"MIT"});

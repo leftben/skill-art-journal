@@ -1,5 +1,6 @@
 // Editorial diagrams explain capabilities; they are not generated project results.
 export const illustrations = {
+ "line-art-animation":{stages:[["sketch","先畫人物與角落"],["timeline","安排步態與日夜"],["frames","逐格檢查再交付"]],summary:"用 SVG 線條與程式安排互動動畫；本站功能示意，非作者成果或實測。"},
  'pixel-worlds':{stages:[['dashboard','選定控制項'],['sprites','用數值驅動場景'],['frames','逐格看圖修正']],summary:'控制項的進度或狀態驅動像素場景；本站功能示意，非作者成果或實測。'},
  'mengli-ip-system':{stages:[['character','先確認原創角色'],['palette','固定服裝與主色'],['storyboard','延伸插畫與貼紙']],summary:'先固定角色錨點，再分批製作和檢查系列圖像；本站功能示意，非作者成果或實測。'},
  'svg-skills':{stages:[['brief','看清構圖與部件'],['sketch','重建向量路徑'],['iterate','渲染比對再修改']],summary:'依原圖或文字規劃可編輯部件，畫出真正 SVG 並看圖修正；本站功能示意，非作者成果或技能實測。'},

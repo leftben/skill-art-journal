@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-10-28",
-    "version": "1.0",
-    "slugs": [
-      "pixel2motion",
-      "brand-identity",
-      "comfyui-mcp",
-      "diorama",
-      "remotion"
-    ]
-  },
-  {
     "date": "2026-10-29",
     "version": "1.0",
     "slugs": [
@@ -327,6 +316,17 @@
       "codixel",
       "arjun-blender-skills",
       "pixel-worlds"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "version": "1.0",
+    "slugs": [
+      "claude-animation-skills",
+      "aseprite-ai-artist",
+      "pixelfx",
+      "line-art-animation",
+      "mengto-illustration"
     ]
   }
 ]
