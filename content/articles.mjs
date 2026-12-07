@@ -570,3 +570,9 @@ articles.unshift(...december4Articles);
 import {applyDecember4Updates} from "./updates-2026-12-04.mjs";
 applyDecember4Updates(articles);
 assetSources.push({"file":"line-art-walker.gif","repo":"JDhruv14/line-art-animation","url":"https://raw.githubusercontent.com/JDhruv14/line-art-animation/f9be468823ce9efa763be038dca1a90077d2404e/media/walker.gif","title":"Line-Art Animation 原作者的細線條人物行走動畫；MIT，非本站生成或實測","license":"MIT"});
+
+import {newArticles as december7Articles} from "./new-2026-12-07.mjs";
+articles.unshift(...december7Articles);
+import {applyDecember7Updates} from "./updates-2026-12-07.mjs";
+applyDecember7Updates(articles);
+assetSources.push({"file":"pixelcore-glasshouse.png","repo":"xikhar/pixelcore","url":"https://raw.githubusercontent.com/xikhar/pixelcore/d6ed15e496217985402e6ef0f6c37bb6d35d7b42/skills/pixelcore/assets/gallery/made-with-engine/glasshouse-afternoon@2x.png","title":"Shikhar／pixelcore，作者提供的代理使用隨附引擎製作成果；非本站實測，也非圖像模型生成示意：午後溫室與格柵光影（MIT）","license":"MIT"});

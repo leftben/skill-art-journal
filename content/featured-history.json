@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-10-29",
-    "version": "1.0",
-    "slugs": [
-      "sprite-gen",
-      "logo-design",
-      "diagram-design",
-      "anatomy",
-      "pixel2motion"
-    ]
-  },
-  {
     "date": "2026-10-30",
     "version": "1.0",
     "slugs": [
@@ -327,6 +316,17 @@
       "pixelfx",
       "line-art-animation",
       "mengto-illustration"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "version": "1.0",
+    "slugs": [
+      "pixelcore",
+      "claude-animation-skills",
+      "image-to-sculpt",
+      "sprite-stacking",
+      "cc-blender-skill"
     ]
   }
 ]
