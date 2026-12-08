@@ -575,4 +575,10 @@ import {newArticles as december7Articles} from "./new-2026-12-07.mjs";
 articles.unshift(...december7Articles);
 import {applyDecember7Updates} from "./updates-2026-12-07.mjs";
 applyDecember7Updates(articles);
+import {applyDecember8Updates} from './updates-2026-12-08.mjs';
+applyDecember8Updates(articles);
 assetSources.push({"file":"pixelcore-glasshouse.png","repo":"xikhar/pixelcore","url":"https://raw.githubusercontent.com/xikhar/pixelcore/d6ed15e496217985402e6ef0f6c37bb6d35d7b42/skills/pixelcore/assets/gallery/made-with-engine/glasshouse-afternoon@2x.png","title":"Shikhar／pixelcore，作者提供的代理使用隨附引擎製作成果；非本站實測，也非圖像模型生成示意：午後溫室與格柵光影（MIT）","license":"MIT"});
+
+import {newArticles as december8Articles} from "./new-2026-12-08.mjs";
+articles.unshift(...december8Articles);
+assetSources.push({"file":"plotter-iris.png","repo":"pasqualevitiello/plotter","url":"https://raw.githubusercontent.com/pasqualevitiello/plotter/a45da59517cac99d7905c3b25fc394858ed7a662/.github/assets/iris-aperture.png","title":"Pasquale Vitiello／Plotter 原作者光圈線稿示例（MIT）；非本站生成或實測","license":"MIT"});

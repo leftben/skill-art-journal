@@ -1,5 +1,6 @@
 // Editorial diagrams explain capabilities; they are not generated project results.
 export const illustrations = {
+ "plotter":{stages:[["brief","把功能變成關係"],["sketch","線條刻度與構圖"],["timeline","檢查動作與備用圖"]],summary:"以幾何關係畫出功能，再安排動作；本站功能示意，非作者成果或實測。"},
  "pixelcore":{stages:[["sketch","用形狀搭建場景"],["palette","安排材質與光影"],["frames","檢查動畫與交付"]],summary:"幾何形狀經像素引擎渲染為場景與動畫；本站功能示意，非作者成果或實測。"},
  "line-art-animation":{stages:[["sketch","先畫人物與角落"],["timeline","安排步態與日夜"],["frames","逐格檢查再交付"]],summary:"用 SVG 線條與程式安排互動動畫；本站功能示意，非作者成果或實測。"},
  'pixel-worlds':{stages:[['dashboard','選定控制項'],['sprites','用數值驅動場景'],['frames','逐格看圖修正']],summary:'控制項的進度或狀態驅動像素場景；本站功能示意，非作者成果或實測。'},

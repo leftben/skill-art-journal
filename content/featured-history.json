@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-10-30",
-    "version": "1.0",
-    "slugs": [
-      "logo-design",
-      "dream-loop",
-      "illo",
-      "aseprite-ai-artist",
-      "blender-production-skills"
-    ]
-  },
-  {
     "date": "2026-10-31",
     "version": "1.0",
     "slugs": [
@@ -327,6 +316,17 @@
       "image-to-sculpt",
       "sprite-stacking",
       "cc-blender-skill"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "version": "1.0",
+    "slugs": [
+      "pixelcore",
+      "diagram-design",
+      "impeccable",
+      "ui-ux-pro-max",
+      "plotter"
     ]
   }
 ]

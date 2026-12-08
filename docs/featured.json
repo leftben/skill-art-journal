@@ -1,83 +1,83 @@
 {
   "version": "1.0",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "items": [
     {
       "slug": "pixelcore",
       "repo": "xikhar/pixelcore",
       "category": "像素與遊戲",
       "published": "2026-12-07",
-      "score": 75.8212,
+      "score": 82.9181,
+      "factors": {
+        "visual": 1,
+        "relevance": 1,
+        "growth": 1,
+        "freshness": 0.9057236642639067,
+        "popularity": 0.6332267940610218
+      },
+      "exposures": 1,
+      "penalty": 12
+    },
+    {
+      "slug": "diagram-design",
+      "repo": "cathrynlavery/diagram-design",
+      "category": "插畫與圖解",
+      "published": "2026-10-20",
+      "score": 80.6389,
+      "factors": {
+        "visual": 1,
+        "relevance": 1,
+        "growth": 0.11215335320802339,
+        "freshness": 0.9057236642639067,
+        "popularity": 0.9810015001394465
+      },
+      "exposures": 0,
+      "penalty": 0
+    },
+    {
+      "slug": "impeccable",
+      "repo": "pbakaus/impeccable",
+      "category": "網頁與介面",
+      "published": "2026-11-11",
+      "score": 76.7784,
+      "factors": {
+        "visual": 1,
+        "relevance": 0.8,
+        "growth": 0.08892150949134117,
+        "freshness": 1,
+        "popularity": 1
+      },
+      "exposures": 0,
+      "penalty": 0
+    },
+    {
+      "slug": "ui-ux-pro-max",
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "category": "網頁與介面",
+      "published": "2026-10-20",
+      "score": 76.5523,
+      "factors": {
+        "visual": 1,
+        "relevance": 0.8,
+        "growth": 0.0776130788885161,
+        "freshness": 1,
+        "popularity": 1
+      },
+      "exposures": 0,
+      "penalty": 0
+    },
+    {
+      "slug": "plotter",
+      "repo": "pasqualevitiello/plotter",
+      "category": "插畫與圖解",
+      "published": "2026-12-08",
+      "score": 74.8691,
       "factors": {
         "visual": 1,
         "relevance": 1,
         "growth": 0,
         "freshness": 1,
-        "popularity": 0.5821248809778402
-      },
-      "exposures": 0,
-      "penalty": 0
-    },
-    {
-      "slug": "claude-animation-skills",
-      "repo": "artemnovitckii/claude-animation-skills",
-      "category": "影像與影片",
-      "published": "2026-11-08",
-      "score": 74.0205,
-      "factors": {
-        "visual": 1,
-        "relevance": 0.9,
-        "growth": 0.5934948520856614,
-        "freshness": 1,
-        "popularity": 0.6650620743422122
-      },
-      "exposures": 1,
-      "penalty": 12
-    },
-    {
-      "slug": "image-to-sculpt",
-      "repo": "gokayfem/image-to-sculpt",
-      "category": "3D 與材質",
-      "published": "2026-11-24",
-      "score": 70.681,
-      "factors": {
-        "visual": 0.45,
-        "relevance": 1,
-        "growth": 0.5843066894427652,
-        "freshness": 1,
-        "popularity": 0.5494823615772846
-      },
-      "exposures": 0,
-      "penalty": 0
-    },
-    {
-      "slug": "sprite-stacking",
-      "repo": "danielwh2/sprite-stacking",
-      "category": "像素與遊戲",
-      "published": "2026-11-23",
-      "score": 70.452,
-      "factors": {
-        "visual": 1,
-        "relevance": 1,
-        "growth": 0.6772986754532686,
-        "freshness": 0.5,
-        "popularity": 0.6406065774029421
-      },
-      "exposures": 1,
-      "penalty": 12
-    },
-    {
-      "slug": "cc-blender-skill",
-      "repo": "RobLe3/cc-blender-skill",
-      "category": "3D 與材質",
-      "published": "2026-11-25",
-      "score": 70.4075,
-      "factors": {
-        "visual": 1,
-        "relevance": 1,
-        "growth": 0.3062087757707731,
-        "freshness": 0.3047534135511189,
-        "popularity": 0.4712051714386245
+        "popularity": 0.4869137808068397
       },
       "exposures": 0,
       "penalty": 0
@@ -89,173 +89,29 @@
       "repo": "xikhar/pixelcore",
       "category": "像素與遊戲",
       "published": "2026-12-07",
-      "score": 75.8212,
+      "score": 82.9181,
       "factors": {
         "visual": 1,
         "relevance": 1,
-        "growth": 0,
-        "freshness": 1,
-        "popularity": 0.5821248809778402
-      },
-      "exposures": 0,
-      "penalty": 0
-    },
-    {
-      "slug": "claude-animation-skills",
-      "repo": "artemnovitckii/claude-animation-skills",
-      "category": "影像與影片",
-      "published": "2026-11-08",
-      "score": 74.0205,
-      "factors": {
-        "visual": 1,
-        "relevance": 0.9,
-        "growth": 0.5934948520856614,
-        "freshness": 1,
-        "popularity": 0.6650620743422122
+        "growth": 1,
+        "freshness": 0.9057236642639067,
+        "popularity": 0.6332267940610218
       },
       "exposures": 1,
       "penalty": 12
-    },
-    {
-      "slug": "image-to-sculpt",
-      "repo": "gokayfem/image-to-sculpt",
-      "category": "3D 與材質",
-      "published": "2026-11-24",
-      "score": 70.681,
-      "factors": {
-        "visual": 0.45,
-        "relevance": 1,
-        "growth": 0.5843066894427652,
-        "freshness": 1,
-        "popularity": 0.5494823615772846
-      },
-      "exposures": 0,
-      "penalty": 0
-    },
-    {
-      "slug": "sprite-stacking",
-      "repo": "danielwh2/sprite-stacking",
-      "category": "像素與遊戲",
-      "published": "2026-11-23",
-      "score": 70.452,
-      "factors": {
-        "visual": 1,
-        "relevance": 1,
-        "growth": 0.6772986754532686,
-        "freshness": 0.5,
-        "popularity": 0.6406065774029421
-      },
-      "exposures": 1,
-      "penalty": 12
-    },
-    {
-      "slug": "cc-blender-skill",
-      "repo": "RobLe3/cc-blender-skill",
-      "category": "3D 與材質",
-      "published": "2026-11-25",
-      "score": 70.4075,
-      "factors": {
-        "visual": 1,
-        "relevance": 1,
-        "growth": 0.3062087757707731,
-        "freshness": 0.3047534135511189,
-        "popularity": 0.4712051714386245
-      },
-      "exposures": 0,
-      "penalty": 0
     },
     {
       "slug": "diagram-design",
       "repo": "cathrynlavery/diagram-design",
       "category": "插畫與圖解",
       "published": "2026-10-20",
-      "score": 70.0637,
+      "score": 80.6389,
       "factors": {
         "visual": 1,
         "relevance": 1,
-        "growth": 0.11291667877698007,
-        "freshness": 1,
-        "popularity": 0.9805376157369843
-      },
-      "exposures": 1,
-      "penalty": 12
-    },
-    {
-      "slug": "baoyu-skills",
-      "repo": "JimLiu/baoyu-skills",
-      "category": "插畫與圖解",
-      "published": "2026-10-20",
-      "score": 67.9665,
-      "factors": {
-        "visual": 1,
-        "relevance": 1,
-        "growth": 0.01571154014804624,
-        "freshness": 0.25,
-        "popularity": 0.8902282841585526
-      },
-      "exposures": 0,
-      "penalty": 0
-    },
-    {
-      "slug": "sprite-gen",
-      "repo": "aldegad/sprite-gen",
-      "category": "像素與遊戲",
-      "published": "2026-10-29",
-      "score": 67.2835,
-      "factors": {
-        "visual": 1,
-        "relevance": 1,
-        "growth": 0.09857415822858762,
-        "freshness": 1,
-        "popularity": 0.7312004641365915
-      },
-      "exposures": 1,
-      "penalty": 12
-    },
-    {
-      "slug": "logo-design",
-      "repo": "kaankiziltug/logo-design-skill",
-      "category": "品牌與設計",
-      "published": "2026-10-20",
-      "score": 65.788,
-      "factors": {
-        "visual": 1,
-        "relevance": 1,
-        "growth": 0.13857755034561378,
-        "freshness": 0.009523544173472464,
-        "popularity": 0.7873630462395266
-      },
-      "exposures": 0,
-      "penalty": 0
-    },
-    {
-      "slug": "anatomy",
-      "repo": "wheresryan22/anatomy",
-      "category": "插畫與圖解",
-      "published": "2026-10-20",
-      "score": 65.5077,
-      "factors": {
-        "visual": 1,
-        "relevance": 1,
-        "growth": 0.07027760350194383,
-        "freshness": 0.008625699325576662,
-        "popularity": 0.8972804277950044
-      },
-      "exposures": 0,
-      "penalty": 0
-    },
-    {
-      "slug": "scenario-skills",
-      "repo": "scenario-labs/skills",
-      "category": "像素與遊戲",
-      "published": "2026-10-20",
-      "score": 64.7761,
-      "factors": {
-        "visual": 0.45,
-        "relevance": 1,
-        "growth": 0.19520249187551403,
-        "freshness": 1,
-        "popularity": 0.7372020582630572
+        "growth": 0.11215335320802339,
+        "freshness": 0.9057236642639067,
+        "popularity": 0.9810015001394465
       },
       "exposures": 0,
       "penalty": 0
@@ -265,301 +121,61 @@
       "repo": "pbakaus/impeccable",
       "category": "網頁與介面",
       "published": "2026-11-11",
-      "score": 64.6,
+      "score": 76.7784,
       "factors": {
         "visual": 1,
         "relevance": 0.8,
-        "growth": 0.07999803855463898,
+        "growth": 0.08892150949134117,
         "freshness": 1,
         "popularity": 1
       },
-      "exposures": 1,
-      "penalty": 12
+      "exposures": 0,
+      "penalty": 0
     },
     {
       "slug": "ui-ux-pro-max",
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "category": "網頁與介面",
       "published": "2026-10-20",
-      "score": 64.4352,
+      "score": 76.5523,
       "factors": {
         "visual": 1,
         "relevance": 0.8,
-        "growth": 0.07175847328901384,
+        "growth": 0.0776130788885161,
         "freshness": 1,
         "popularity": 1
       },
-      "exposures": 1,
-      "penalty": 12
-    },
-    {
-      "slug": "stitch-skills",
-      "repo": "google-labs-code/stitch-skills",
-      "category": "網頁與介面",
-      "published": "2026-10-20",
-      "score": 63.8899,
-      "factors": {
-        "visual": 0.45,
-        "relevance": 0.8,
-        "growth": 0.3464976486704419,
-        "freshness": 1,
-        "popularity": 0.8459926523958858
-      },
       "exposures": 0,
       "penalty": 0
     },
     {
-      "slug": "garden-skills",
-      "repo": "ConardLi/garden-skills",
-      "category": "影像與影片",
-      "published": "2026-10-20",
-      "score": 63.7124,
-      "factors": {
-        "visual": 1,
-        "relevance": 0.9,
-        "growth": 0.05438457262881652,
-        "freshness": 0.11321545803298834,
-        "popularity": 0.8426504104392792
-      },
-      "exposures": 0,
-      "penalty": 0
-    },
-    {
-      "slug": "iart-motion-design",
-      "repo": "iart-ai/motion-design-skills",
-      "category": "品牌與設計",
-      "published": "2026-10-26",
-      "score": 63.6596,
-      "factors": {
-        "visual": 1,
-        "relevance": 1,
-        "growth": 0.1722667196537747,
-        "freshness": 0.015625,
-        "popularity": 0.49799169588496695
-      },
-      "exposures": 0,
-      "penalty": 0
-    },
-    {
-      "slug": "ian-xiaohei",
-      "repo": "helloianneo/ian-xiaohei-illustrations",
+      "slug": "plotter",
+      "repo": "pasqualevitiello/plotter",
       "category": "插畫與圖解",
-      "published": "2026-10-20",
-      "score": 63.6567,
-      "factors": {
-        "visual": 1,
-        "relevance": 1,
-        "growth": 0.013479549020696757,
-        "freshness": 0.008625699325576662,
-        "popularity": 0.8257702846693566
-      },
-      "exposures": 0,
-      "penalty": 0
-    },
-    {
-      "slug": "brand-identity",
-      "repo": "fatihaydost/brand-identity-skill",
-      "category": "品牌與設計",
-      "published": "2026-10-27",
-      "score": 63.5879,
-      "factors": {
-        "visual": 1,
-        "relevance": 1,
-        "growth": 0.19795192293396924,
-        "freshness": 0.7429971445684742,
-        "popularity": 0.5483878155458398
-      },
-      "exposures": 1,
-      "penalty": 12
-    },
-    {
-      "slug": "dream-loop",
-      "repo": "achimala/dream-loop",
-      "category": "3D 與材質",
-      "published": "2026-10-20",
-      "score": 63.508,
-      "factors": {
-        "visual": 1,
-        "relevance": 1,
-        "growth": 0.07621657384761188,
-        "freshness": 0.008625699325576662,
-        "popularity": 0.6854322805851931
-      },
-      "exposures": 0,
-      "penalty": 0
-    },
-    {
-      "slug": "line-art-animation",
-      "repo": "JDhruv14/line-art-animation",
-      "category": "插畫與圖解",
-      "published": "2026-12-04",
-      "score": 63.4375,
-      "factors": {
-        "visual": 1,
-        "relevance": 1,
-        "growth": 0.1455400573450162,
-        "freshness": 0.7429971445684742,
-        "popularity": 0.6381783433844339
-      },
-      "exposures": 1,
-      "penalty": 12
-    },
-    {
-      "slug": "diorama",
-      "repo": "sloemo01/diorama",
-      "category": "像素與遊戲",
-      "published": "2026-10-27",
-      "score": 63.4087,
-      "factors": {
-        "visual": 1,
-        "relevance": 1,
-        "growth": 0.026132884225836834,
-        "freshness": 0.13801118920922653,
-        "popularity": 0.5815897043224545
-      },
-      "exposures": 0,
-      "penalty": 0
-    },
-    {
-      "slug": "codixel",
-      "repo": "mankidev/codixel",
-      "category": "像素與遊戲",
-      "published": "2026-11-05",
-      "score": 62.8521,
-      "factors": {
-        "visual": 1,
-        "relevance": 1,
-        "growth": 0.7006364938037236,
-        "freshness": 0.04205938101976114,
-        "popularity": 0.5208452106168939
-      },
-      "exposures": 1,
-      "penalty": 12
-    },
-    {
-      "slug": "pixel2motion",
-      "repo": "nolangz/pixel2motion",
-      "category": "品牌與設計",
-      "published": "2026-10-28",
-      "score": 62.479,
-      "factors": {
-        "visual": 1,
-        "relevance": 1,
-        "growth": 0.015543587272045245,
-        "freshness": 0.019047088346944928,
-        "popularity": 0.6882447348485224
-      },
-      "exposures": 0,
-      "penalty": 0
-    },
-    {
-      "slug": "taste-skill",
-      "repo": "Leonxlnx/taste-skill",
-      "category": "網頁與介面",
-      "published": "2026-10-20",
-      "score": 62.1391,
-      "factors": {
-        "visual": 1,
-        "relevance": 0.8,
-        "growth": 0.06449903888981563,
-        "freshness": 0.05660772901649415,
-        "popularity": 1
-      },
-      "exposures": 0,
-      "penalty": 0
-    },
-    {
-      "slug": "aseprite-ai-artist",
-      "repo": "with-pebbly/aseprite-ai-artist",
-      "category": "像素與遊戲",
-      "published": "2026-10-21",
-      "score": 62.0864,
-      "factors": {
-        "visual": 1,
-        "relevance": 1,
-        "growth": 0.2058084079818269,
-        "freshness": 0.6095068271022377,
-        "popularity": 0.5827627704767433
-      },
-      "exposures": 1,
-      "penalty": 12
-    },
-    {
-      "slug": "pixel-asset-master",
-      "repo": "424431185/pixel-asset-master-skills",
-      "category": "像素與遊戲",
-      "published": "2026-11-16",
-      "score": 61.9259,
-      "factors": {
-        "visual": 1,
-        "relevance": 1,
-        "growth": 0.039513943978392016,
-        "freshness": 0.125,
-        "popularity": 0.4260667536990012
-      },
-      "exposures": 0,
-      "penalty": 0
-    },
-    {
-      "slug": "comfyui-mcp",
-      "repo": "artokun/comfyui-mcp",
-      "category": "影像與影片",
-      "published": "2026-10-20",
-      "score": 61.829,
-      "factors": {
-        "visual": 1,
-        "relevance": 0.9,
-        "growth": 0.027840986785541654,
-        "freshness": 0.18574928614211858,
-        "popularity": 0.5985990196862683
-      },
-      "exposures": 0,
-      "penalty": 0
-    },
-    {
-      "slug": "rossark-motion",
-      "repo": "rossark0/rossark-motion-skill",
-      "category": "影像與影片",
-      "published": "2026-11-09",
-      "score": 61.6391,
-      "factors": {
-        "visual": 1,
-        "relevance": 0.9,
-        "growth": 0.10904997311374756,
-        "freshness": 0.0625,
-        "popularity": 0.6020599913279624
-      },
-      "exposures": 0,
-      "penalty": 0
-    },
-    {
-      "slug": "3dicon",
-      "repo": "samyost1/3dicon",
-      "category": "3D 與材質",
-      "published": "2026-10-26",
-      "score": 61.5268,
+      "published": "2026-12-08",
+      "score": 74.8691,
       "factors": {
         "visual": 1,
         "relevance": 1,
         "growth": 0,
-        "freshness": 0.05660772901649415,
-        "popularity": 0.5677698181474511
+        "freshness": 1,
+        "popularity": 0.4869137808068397
       },
       "exposures": 0,
       "penalty": 0
     },
     {
-      "slug": "srt-whiteboard-animation",
-      "repo": "geeklee/srt-whiteboard-animation",
-      "category": "影像與影片",
-      "published": "2026-10-31",
-      "score": 61.2717,
+      "slug": "pixelfx-godot",
+      "repo": "winkidney/pixelfx-godot",
+      "category": "像素與遊戲",
+      "published": "2026-11-30",
+      "score": 72.2306,
       "factors": {
         "visual": 1,
-        "relevance": 0.9,
-        "growth": 0.04134080560164701,
-        "freshness": 0.025635479875238686,
-        "popularity": 0.7560346487285188
+        "relevance": 1,
+        "growth": 0.26625138691219097,
+        "freshness": 0.45286183213195336,
+        "popularity": 0.5112605001534575
       },
       "exposures": 0,
       "penalty": 0
@@ -569,93 +185,205 @@
       "repo": "alexgreensh/anidoodle",
       "category": "插畫與圖解",
       "published": "2026-11-14",
-      "score": 60.7813,
+      "score": 72.2083,
       "factors": {
         "visual": 1,
         "relevance": 1,
-        "growth": 0.46655240566117867,
-        "freshness": 0.10254191950095475,
-        "popularity": 0.6912124448909902
+        "growth": 0.3640100140926754,
+        "freshness": 1,
+        "popularity": 0.6928084410877622
       },
       "exposures": 1,
       "penalty": 12
     },
     {
-      "slug": "illo",
-      "repo": "tmchow/illo-skill",
-      "category": "插畫與圖解",
-      "published": "2026-10-22",
-      "score": 60.6762,
-      "factors": {
-        "visual": 1,
-        "relevance": 1,
-        "growth": 0.010029529640448502,
-        "freshness": 0.010514845254940284,
-        "popularity": 0.531792968532887
-      },
-      "exposures": 0,
-      "penalty": 0
-    },
-    {
-      "slug": "pixel-art-studio",
-      "repo": "Gamezxz/pixel-art-studio",
-      "category": "像素與遊戲",
-      "published": "2026-10-20",
-      "score": 60.1844,
-      "factors": {
-        "visual": 1,
-        "relevance": 1,
-        "growth": 0.03939526898053687,
-        "freshness": 0.008625699325576662,
-        "popularity": 0.4267077816740435
-      },
-      "exposures": 0,
-      "penalty": 0
-    },
-    {
-      "slug": "claude-blender-films",
-      "repo": "mromidev/claude-blender-skills",
-      "category": "3D 與材質",
-      "published": "2026-11-20",
-      "score": 60.1254,
-      "factors": {
-        "visual": 1,
-        "relevance": 1,
-        "growth": 0.46754023875933237,
-        "freshness": 0.18574928614211858,
-        "popularity": 0.49883091880368857
-      },
-      "exposures": 1,
-      "penalty": 12
-    },
-    {
-      "slug": "pixelfx",
-      "repo": "patch-gg/pixelfx",
-      "category": "像素與遊戲",
-      "published": "2026-11-04",
-      "score": 59.7124,
-      "factors": {
-        "visual": 1,
-        "relevance": 1,
-        "growth": 0.377496999533637,
-        "freshness": 0.06900559460461327,
-        "popularity": 0.8127417118782836
-      },
-      "exposures": 1,
-      "penalty": 12
-    },
-    {
-      "slug": "pixel-style-poster",
-      "repo": "v92388375-gif/pixel-style-poster-skill",
+      "slug": "logo-design",
+      "repo": "kaankiziltug/logo-design-skill",
       "category": "品牌與設計",
-      "published": "2026-10-24",
-      "score": 59.6325,
+      "published": "2026-10-20",
+      "score": 70.4719,
       "factors": {
         "visual": 1,
         "relevance": 1,
-        "growth": 0,
-        "freshness": 0.012817739937619343,
-        "popularity": 0.444021617608011
+        "growth": 0.3726615492421074,
+        "freshness": 0.008625699325576662,
+        "popularity": 0.7889261403712556
+      },
+      "exposures": 0,
+      "penalty": 0
+    },
+    {
+      "slug": "baoyu-skills",
+      "repo": "JimLiu/baoyu-skills",
+      "category": "插畫與圖解",
+      "published": "2026-10-20",
+      "score": 67.5649,
+      "factors": {
+        "visual": 1,
+        "relevance": 1,
+        "growth": 0.01328028273825548,
+        "freshness": 0.22643091606597668,
+        "popularity": 0.8902835945978523
+      },
+      "exposures": 0,
+      "penalty": 0
+    },
+    {
+      "slug": "brand-identity",
+      "repo": "fatihaydost/brand-identity-skill",
+      "category": "品牌與設計",
+      "published": "2026-10-27",
+      "score": 67.4086,
+      "factors": {
+        "visual": 1,
+        "relevance": 1,
+        "growth": 0.1956909949308081,
+        "freshness": 1,
+        "popularity": 0.5494823615772846
+      },
+      "exposures": 1,
+      "penalty": 12
+    },
+    {
+      "slug": "sprite-gen",
+      "repo": "aldegad/sprite-gen",
+      "category": "像素與遊戲",
+      "published": "2026-10-29",
+      "score": 66.0339,
+      "factors": {
+        "visual": 1,
+        "relevance": 1,
+        "growth": 0.10657296542611884,
+        "freshness": 0.9057236642639067,
+        "popularity": 0.731659530061638
+      },
+      "exposures": 1,
+      "penalty": 12
+    },
+    {
+      "slug": "image-to-sculpt",
+      "repo": "gokayfem/image-to-sculpt",
+      "category": "3D 與材質",
+      "published": "2026-11-24",
+      "score": 65.705,
+      "factors": {
+        "visual": 0.45,
+        "relevance": 1,
+        "growth": 1,
+        "freshness": 0.9057236642639067,
+        "popularity": 0.5619119429270535
+      },
+      "exposures": 1,
+      "penalty": 12
+    },
+    {
+      "slug": "anatomy",
+      "repo": "wheresryan22/anatomy",
+      "category": "插畫與圖解",
+      "published": "2026-10-20",
+      "score": 65.6451,
+      "factors": {
+        "visual": 1,
+        "relevance": 1,
+        "growth": 0.07759390708998895,
+        "freshness": 0.0078125,
+        "popularity": 0.8976029135648085
+      },
+      "exposures": 0,
+      "penalty": 0
+    },
+    {
+      "slug": "sprite-stacking",
+      "repo": "danielwh2/sprite-stacking",
+      "category": "像素與遊戲",
+      "published": "2026-11-23",
+      "score": 64.2928,
+      "factors": {
+        "visual": 1,
+        "relevance": 1,
+        "growth": 1,
+        "freshness": 0.45286183213195336,
+        "popularity": 0.649986351326839
+      },
+      "exposures": 2,
+      "penalty": 24
+    },
+    {
+      "slug": "diorama",
+      "repo": "sloemo01/diorama",
+      "category": "像素與遊戲",
+      "published": "2026-10-27",
+      "score": 63.9438,
+      "factors": {
+        "visual": 1,
+        "relevance": 1,
+        "growth": 0.06248468463496277,
+        "freshness": 0.125,
+        "popularity": 0.581911205848235
+      },
+      "exposures": 0,
+      "penalty": 0
+    },
+    {
+      "slug": "ian-xiaohei",
+      "repo": "helloianneo/ian-xiaohei-illustrations",
+      "category": "插畫與圖解",
+      "published": "2026-10-20",
+      "score": 63.7447,
+      "factors": {
+        "visual": 1,
+        "relevance": 1,
+        "growth": 0.01845403740681108,
+        "freshness": 0.0078125,
+        "popularity": 0.8258477220263852
+      },
+      "exposures": 0,
+      "penalty": 0
+    },
+    {
+      "slug": "garden-skills",
+      "repo": "ConardLi/garden-skills",
+      "category": "影像與影片",
+      "published": "2026-10-20",
+      "score": 63.6858,
+      "factors": {
+        "visual": 1,
+        "relevance": 0.9,
+        "growth": 0.060931895170742593,
+        "freshness": 0.10254191950095475,
+        "popularity": 0.842905191056221
+      },
+      "exposures": 0,
+      "penalty": 0
+    },
+    {
+      "slug": "claude-animation-skills",
+      "repo": "artemnovitckii/claude-animation-skills",
+      "category": "影像與影片",
+      "published": "2026-11-08",
+      "score": 63.6496,
+      "factors": {
+        "visual": 1,
+        "relevance": 0.9,
+        "growth": 0.7440025203178627,
+        "freshness": 0.9057236642639067,
+        "popularity": 0.6683660113841021
+      },
+      "exposures": 2,
+      "penalty": 24
+    },
+    {
+      "slug": "pixel2motion",
+      "repo": "nolangz/pixel2motion",
+      "category": "品牌與設計",
+      "published": "2026-10-28",
+      "score": 63.4203,
+      "factors": {
+        "visual": 1,
+        "relevance": 1,
+        "growth": 0.063814543756481,
+        "freshness": 0.017251398651153323,
+        "popularity": 0.6885273051564463
       },
       "exposures": 0,
       "penalty": 0
@@ -665,61 +393,333 @@
       "repo": "MengTo/Skills",
       "category": "插畫與圖解",
       "published": "2026-10-20",
-      "score": 59.4663,
+      "score": 63.335,
       "factors": {
         "visual": 1,
         "relevance": 1,
-        "growth": 0.27581385472826586,
+        "growth": 0.4682704684378751,
         "freshness": 1,
-        "popularity": 0.7950035995265765
+        "popularity": 0.7969594514178586
       },
       "exposures": 2,
       "penalty": 24
     },
     {
-      "slug": "pixelfx-godot",
-      "repo": "winkidney/pixelfx-godot",
-      "category": "像素與遊戲",
-      "published": "2026-11-30",
-      "score": 57.5248,
+      "slug": "blender-agent-skills",
+      "repo": "EL4CTEO/blender-skills",
+      "category": "3D 與材質",
+      "published": "2026-10-23",
+      "score": 63.3287,
       "factors": {
         "visual": 1,
         "relevance": 1,
-        "growth": 0.09646050773711137,
-        "freshness": 0.5,
-        "popularity": 0.5095549410775645
+        "growth": 0.49495858644210705,
+        "freshness": 1,
+        "popularity": 0.7429497521450119
       },
-      "exposures": 1,
-      "penalty": 12
+      "exposures": 2,
+      "penalty": 24
+    },
+    {
+      "slug": "dream-loop",
+      "repo": "achimala/dream-loop",
+      "category": "3D 與材質",
+      "published": "2026-10-20",
+      "score": 63.2899,
+      "factors": {
+        "visual": 1,
+        "relevance": 1,
+        "growth": 0.06577173503889014,
+        "freshness": 0.0078125,
+        "popularity": 0.6857241345343879
+      },
+      "exposures": 0,
+      "penalty": 0
+    },
+    {
+      "slug": "scenario-skills",
+      "repo": "scenario-labs/skills",
+      "category": "像素與遊戲",
+      "published": "2026-10-20",
+      "score": 63.1228,
+      "factors": {
+        "visual": 0.45,
+        "relevance": 1,
+        "growth": 0.18285308608332446,
+        "freshness": 0.9057236642639067,
+        "popularity": 0.7379860208036436
+      },
+      "exposures": 0,
+      "penalty": 0
+    },
+    {
+      "slug": "rossark-motion",
+      "repo": "rossark0/rossark-motion-skill",
+      "category": "影像與影片",
+      "published": "2026-11-09",
+      "score": 62.8116,
+      "factors": {
+        "visual": 1,
+        "relevance": 0.9,
+        "growth": 0.17167187936895167,
+        "freshness": 0.05660772901649415,
+        "popularity": 0.6029041077515848
+      },
+      "exposures": 0,
+      "penalty": 0
+    },
+    {
+      "slug": "taste-skill",
+      "repo": "Leonxlnx/taste-skill",
+      "category": "網頁與介面",
+      "published": "2026-10-20",
+      "score": 62.0226,
+      "factors": {
+        "visual": 1,
+        "relevance": 0.8,
+        "growth": 0.06267525552412653,
+        "freshness": 0.05127095975047737,
+        "popularity": 1
+      },
+      "exposures": 0,
+      "penalty": 0
+    },
+    {
+      "slug": "3dicon",
+      "repo": "samyost1/3dicon",
+      "category": "3D 與材質",
+      "published": "2026-10-26",
+      "score": 61.9204,
+      "factors": {
+        "visual": 1,
+        "relevance": 1,
+        "growth": 0.023617340545937178,
+        "freshness": 0.05127095975047737,
+        "popularity": 0.5678956094748397
+      },
+      "exposures": 0,
+      "penalty": 0
+    },
+    {
+      "slug": "pixel-art-studio",
+      "repo": "Gamezxz/pixel-art-studio",
+      "category": "像素與遊戲",
+      "published": "2026-10-20",
+      "score": 61.9039,
+      "factors": {
+        "visual": 1,
+        "relevance": 1,
+        "growth": 0.1253498534221616,
+        "freshness": 0.0078125,
+        "popularity": 0.4279758172802473
+      },
+      "exposures": 0,
+      "penalty": 0
+    },
+    {
+      "slug": "srt-whiteboard-animation",
+      "repo": "geeklee/srt-whiteboard-animation",
+      "category": "影像與影片",
+      "published": "2026-10-31",
+      "score": 61.8953,
+      "factors": {
+        "visual": 1,
+        "relevance": 0.9,
+        "growth": 0.0741748712872414,
+        "freshness": 0.023218660767764816,
+        "popularity": 0.7563510749304938
+      },
+      "exposures": 0,
+      "penalty": 0
+    },
+    {
+      "slug": "comfyui-mcp",
+      "repo": "artokun/comfyui-mcp",
+      "category": "影像與影片",
+      "published": "2026-10-20",
+      "score": 61.7212,
+      "factors": {
+        "visual": 1,
+        "relevance": 0.9,
+        "growth": 0.03549426433377948,
+        "freshness": 0.1682375240790445,
+        "popularity": 0.5987753829882422
+      },
+      "exposures": 0,
+      "penalty": 0
     },
     {
       "slug": "arjun-blender-skills",
       "repo": "arjun988/blender-skills",
       "category": "3D 與材質",
       "published": "2026-11-06",
-      "score": 57.371,
+      "score": 61.6518,
       "factors": {
         "visual": 1,
         "relevance": 1,
-        "growth": 0.3050105565393936,
-        "freshness": 0.04643732153552963,
-        "popularity": 0.757421218607314
+        "growth": 0.5212369418090397,
+        "freshness": 0.04205938101976114,
+        "popularity": 0.7596195864124973
       },
       "exposures": 1,
       "penalty": 12
     },
     {
-      "slug": "claude-drawing",
-      "repo": "cloveric/claude-drawing-skill",
+      "slug": "line-art-animation",
+      "repo": "JDhruv14/line-art-animation",
       "category": "插畫與圖解",
-      "published": "2026-11-12",
-      "score": 57.0269,
+      "published": "2026-12-04",
+      "score": 61.6394,
       "factors": {
         "visual": 1,
         "relevance": 1,
-        "growth": 0.36146754806232767,
-        "freshness": 0.08411876203952225,
-        "popularity": 0.5535795232036181
+        "growth": 0.10791685749557206,
+        "freshness": 0.6729500963161781,
+        "popularity": 0.6386805806124836
+      },
+      "exposures": 1,
+      "penalty": 12
+    },
+    {
+      "slug": "aseprite-ai-artist",
+      "repo": "with-pebbly/aseprite-ai-artist",
+      "category": "像素與遊戲",
+      "published": "2026-10-21",
+      "score": 61.2397,
+      "factors": {
+        "visual": 1,
+        "relevance": 1,
+        "growth": 0.2060434292384206,
+        "freshness": 0.5520447568369062,
+        "popularity": 0.5838156184752148
+      },
+      "exposures": 1,
+      "penalty": 12
+    },
+    {
+      "slug": "iart-motion-design",
+      "repo": "iart-ai/motion-design-skills",
+      "category": "品牌與設計",
+      "published": "2026-10-26",
+      "score": 61.0216,
+      "factors": {
+        "visual": 1,
+        "relevance": 1,
+        "growth": 0.041328376003305585,
+        "freshness": 0.014151932254123537,
+        "popularity": 0.4982723387668545
+      },
+      "exposures": 0,
+      "penalty": 0
+    },
+    {
+      "slug": "pixel-asset-master",
+      "repo": "424431185/pixel-asset-master-skills",
+      "category": "像素與遊戲",
+      "published": "2026-11-16",
+      "score": 60.9589,
+      "factors": {
+        "visual": 1,
+        "relevance": 1,
+        "growth": 0,
+        "freshness": 0.11321545803298834,
+        "popularity": 0.4260667536990012
+      },
+      "exposures": 0,
+      "penalty": 0
+    },
+    {
+      "slug": "codixel",
+      "repo": "mankidev/codixel",
+      "category": "像素與遊戲",
+      "published": "2026-11-05",
+      "score": 60.6931,
+      "factors": {
+        "visual": 1,
+        "relevance": 1,
+        "growth": 0.5938640845648725,
+        "freshness": 0.038094176693889856,
+        "popularity": 0.524442804593259
+      },
+      "exposures": 1,
+      "penalty": 12
+    },
+    {
+      "slug": "stitch-skills",
+      "repo": "google-labs-code/stitch-skills",
+      "category": "網頁與介面",
+      "published": "2026-10-20",
+      "score": 60.5912,
+      "factors": {
+        "visual": 0.45,
+        "relevance": 0.8,
+        "growth": 0.25174896598631025,
+        "freshness": 0.9057236642639067,
+        "popularity": 0.8470400153938551
+      },
+      "exposures": 0,
+      "penalty": 0
+    },
+    {
+      "slug": "illo",
+      "repo": "tmchow/illo-skill",
+      "category": "插畫與圖解",
+      "published": "2026-10-22",
+      "score": 60.4608,
+      "factors": {
+        "visual": 1,
+        "relevance": 1,
+        "growth": 0,
+        "freshness": 0.009523544173472464,
+        "popularity": 0.531792968532887
+      },
+      "exposures": 0,
+      "penalty": 0
+    },
+    {
+      "slug": "pixel-style-poster",
+      "repo": "v92388375-gif/pixel-style-poster-skill",
+      "category": "品牌與設計",
+      "published": "2026-10-24",
+      "score": 59.6144,
+      "factors": {
+        "visual": 1,
+        "relevance": 1,
+        "growth": 0,
+        "freshness": 0.011609330383882408,
+        "popularity": 0.444021617608011
+      },
+      "exposures": 0,
+      "penalty": 0
+    },
+    {
+      "slug": "claude-blender-films",
+      "repo": "mromidev/claude-blender-skills",
+      "category": "3D 與材質",
+      "published": "2026-11-20",
+      "score": 59.5813,
+      "factors": {
+        "visual": 1,
+        "relevance": 1,
+        "growth": 0.4519650190453326,
+        "freshness": 0.1682375240790445,
+        "popularity": 0.5018405044662206
+      },
+      "exposures": 1,
+      "penalty": 12
+    },
+    {
+      "slug": "pixelfx",
+      "repo": "patch-gg/pixelfx",
+      "category": "像素與遊戲",
+      "published": "2026-11-04",
+      "score": 58.3164,
+      "factors": {
+        "visual": 1,
+        "relevance": 1,
+        "growth": 0.3119237465543796,
+        "freshness": 0.0625,
+        "popularity": 0.8140445266921917
       },
       "exposures": 1,
       "penalty": 12
@@ -729,13 +729,29 @@
       "repo": "codepawl/creator-generalist",
       "category": "3D 與材質",
       "published": "2026-11-13",
-      "score": 56.8128,
+      "score": 57.7754,
       "factors": {
         "visual": 1,
         "relevance": 1,
-        "growth": 0.053941729252784454,
-        "freshness": 0.5,
-        "popularity": 0.5234000682241798
+        "growth": 0.13700366168626157,
+        "freshness": 0.45286183213195336,
+        "popularity": 0.524235256355007
+      },
+      "exposures": 1,
+      "penalty": 12
+    },
+    {
+      "slug": "cc-blender-skill",
+      "repo": "RobLe3/cc-blender-skill",
+      "category": "3D 與材質",
+      "published": "2026-11-25",
+      "score": 56.7999,
+      "factors": {
+        "visual": 1,
+        "relevance": 1,
+        "growth": 0.2464299179682155,
+        "freshness": 0.27602237841845306,
+        "popularity": 0.47309759697818
       },
       "exposures": 1,
       "penalty": 12
@@ -745,29 +761,45 @@
       "repo": "majidmanzarpour/threejs-game-skills",
       "category": "像素與遊戲",
       "published": "2026-11-08",
-      "score": 56.5765,
+      "score": 54.9022,
       "factors": {
         "visual": 0.45,
         "relevance": 1,
-        "growth": 0.17494071925341262,
-        "freshness": 0.5,
-        "popularity": 0.7077649977875807
+        "growth": 0.12630672010979388,
+        "freshness": 0.45286183213195336,
+        "popularity": 0.7083158487893162
       },
       "exposures": 0,
       "penalty": 0
+    },
+    {
+      "slug": "claude-drawing",
+      "repo": "cloveric/claude-drawing-skill",
+      "category": "插畫與圖解",
+      "published": "2026-11-12",
+      "score": 54.5062,
+      "factors": {
+        "visual": 1,
+        "relevance": 1,
+        "growth": 0.2407164641562189,
+        "freshness": 0.07618835338777971,
+        "popularity": 0.5549033931457099
+      },
+      "exposures": 1,
+      "penalty": 12
     },
     {
       "slug": "remotion",
       "repo": "remotion-dev/skills",
       "category": "影像與影片",
       "published": "2026-10-20",
-      "score": 54.9633,
+      "score": 54.2209,
       "factors": {
         "visual": 0.45,
         "relevance": 0.9,
-        "growth": 0.13921557176519211,
-        "freshness": 0.5520447568369062,
-        "popularity": 0.7898291904839888
+        "growth": 0.14083113968083416,
+        "freshness": 0.5,
+        "popularity": 0.7904228169813985
       },
       "exposures": 0,
       "penalty": 0
@@ -777,13 +809,13 @@
       "repo": "emilkowalski/skills",
       "category": "網頁與介面",
       "published": "2026-11-15",
-      "score": 54.8477,
+      "score": 54.0414,
       "factors": {
         "visual": 0.45,
         "relevance": 0.8,
-        "growth": 0.08254065679037348,
-        "freshness": 0.6729500963161781,
-        "popularity": 0.9602670191349093
+        "growth": 0.0896196646163746,
+        "freshness": 0.6095068271022377,
+        "popularity": 0.9606381442617113
       },
       "exposures": 0,
       "penalty": 0
@@ -793,12 +825,12 @@
       "repo": "syi0808/svg-skills",
       "category": "插畫與圖解",
       "published": "2026-12-01",
-      "score": 53.8229,
+      "score": 52.4085,
       "factors": {
         "visual": 1,
         "relevance": 1,
-        "growth": 0.0316875079837976,
-        "freshness": 0.5520447568369062,
+        "growth": 0,
+        "freshness": 0.5,
         "popularity": 0.19084850188786498
       },
       "exposures": 1,
@@ -809,61 +841,13 @@
       "repo": "fal-ai-community/skills",
       "category": "影像與影片",
       "published": "2026-10-20",
-      "score": 52.3459,
+      "score": 51.028,
       "factors": {
         "visual": 0.45,
         "relevance": 0.9,
-        "growth": 0.013359090388580038,
-        "freshness": 0.7429971445684742,
-        "popularity": 0.4933735240708219
-      },
-      "exposures": 0,
-      "penalty": 0
-    },
-    {
-      "slug": "blender-agent-skills",
-      "repo": "EL4CTEO/blender-skills",
-      "category": "3D 與材質",
-      "published": "2026-10-23",
-      "score": 52.0015,
-      "factors": {
-        "visual": 1,
-        "relevance": 1,
-        "growth": 0.5296505484449668,
-        "freshness": 1,
-        "popularity": 0.7408472674617576
-      },
-      "exposures": 3,
-      "penalty": 36
-    },
-    {
-      "slug": "spritecook-skills",
-      "repo": "SpriteCook/skills",
-      "category": "像素與遊戲",
-      "published": "2026-11-07",
-      "score": 49.6777,
-      "factors": {
-        "visual": 0.45,
-        "relevance": 1,
         "growth": 0,
-        "freshness": 0.5,
-        "popularity": 0.367769818147451
-      },
-      "exposures": 0,
-      "penalty": 0
-    },
-    {
-      "slug": "threejs-skills",
-      "repo": "CloudAI-X/threejs-skills",
-      "category": "3D 與材質",
-      "published": "2026-10-22",
-      "score": 49.5951,
-      "factors": {
-        "visual": 0.45,
-        "relevance": 1,
-        "growth": 0.17766997157749742,
-        "freshness": 0.010514845254940284,
-        "popularity": 0.738393020553472
+        "freshness": 0.6729500963161781,
+        "popularity": 0.4933735240708219
       },
       "exposures": 0,
       "penalty": 0
@@ -873,45 +857,45 @@
       "repo": "orange2ai/orange-line-illustration",
       "category": "插畫與圖解",
       "published": "2026-11-26",
-      "score": 49.0783,
+      "score": 49.6748,
       "factors": {
         "visual": 0.45,
         "relevance": 1,
-        "growth": 0.009908328858720838,
-        "freshness": 0.33647504815808904,
-        "popularity": 0.5333035961109761
+        "growth": 0.0633358079555316,
+        "freshness": 0.3047534135511189,
+        "popularity": 0.5336771833380001
       },
       "exposures": 0,
       "penalty": 0
     },
     {
-      "slug": "meshy-3d-agent",
-      "repo": "meshy-dev/meshy-3d-agent",
+      "slug": "threejs-skills",
+      "repo": "CloudAI-X/threejs-skills",
       "category": "3D 與材質",
-      "published": "2026-11-17",
-      "score": 48.4632,
+      "published": "2026-10-22",
+      "score": 49.6439,
       "factors": {
         "visual": 0.45,
         "relevance": 1,
-        "growth": 0.1552500408838247,
-        "freshness": 0.1682375240790445,
-        "popularity": 0.4334634669496352
+        "growth": 0.18046812912824606,
+        "freshness": 0.009523544173472464,
+        "popularity": 0.7391663545653384
       },
       "exposures": 0,
       "penalty": 0
     },
     {
-      "slug": "blender-game-skills",
-      "repo": "majidmanzarpour/blender-game-skills",
-      "category": "3D 與材質",
-      "published": "2026-10-20",
-      "score": 48.352,
+      "slug": "spritecook-skills",
+      "repo": "SpriteCook/skills",
+      "category": "像素與遊戲",
+      "published": "2026-11-07",
+      "score": 48.9579,
       "factors": {
         "visual": 0.45,
         "relevance": 1,
-        "growth": 0.2481079109195524,
-        "freshness": 0.008625699325576662,
-        "popularity": 0.4760422483423212
+        "growth": 0,
+        "freshness": 0.45286183213195336,
+        "popularity": 0.36650178254124727
       },
       "exposures": 0,
       "penalty": 0
@@ -921,77 +905,29 @@
       "repo": "LottieFiles/motion-design-skill",
       "category": "網頁與介面",
       "published": "2026-10-23",
-      "score": 46.9152,
+      "score": 46.6274,
       "factors": {
         "visual": 0.45,
         "relevance": 0.8,
-        "growth": 0.1939072999457698,
-        "freshness": 0.15237670677555942,
-        "popularity": 0.7251447819051512
+        "growth": 0.18987852626089252,
+        "freshness": 0.13801118920922653,
+        "popularity": 0.7259634392037031
       },
       "exposures": 0,
       "penalty": 0
     },
     {
-      "slug": "imagegen-skills",
-      "repo": "Leonxlnx/imagegen-skills",
-      "category": "品牌與設計",
-      "published": "2026-10-20",
-      "score": 46.0889,
-      "factors": {
-        "visual": 0.45,
-        "relevance": 1,
-        "growth": 0.15805417462621119,
-        "freshness": 0.008625699325576662,
-        "popularity": 0.42984382253107595
-      },
-      "exposures": 0,
-      "penalty": 0
-    },
-    {
-      "slug": "spine-animation-ai",
-      "repo": "GenielabsOpenSource/spine-animation-ai",
-      "category": "像素與遊戲",
-      "published": "2026-10-25",
-      "score": 45.9519,
-      "factors": {
-        "visual": 0.45,
-        "relevance": 1,
-        "growth": 0.0674321749488208,
-        "freshness": 0.014151932254123537,
-        "popularity": 0.5890937170263639
-      },
-      "exposures": 0,
-      "penalty": 0
-    },
-    {
-      "slug": "guizang-material-illustration",
-      "repo": "op7418/guizang-material-illustration",
-      "category": "插畫與圖解",
-      "published": "2026-10-20",
-      "score": 45.9159,
-      "factors": {
-        "visual": 0.45,
-        "relevance": 1,
-        "growth": 0.052897479729553526,
-        "freshness": 0.008625699325576662,
-        "popularity": 0.6228554593123172
-      },
-      "exposures": 0,
-      "penalty": 0
-    },
-    {
-      "slug": "holo-card-studio",
-      "repo": "EverettFish/holo-card-studio",
+      "slug": "meshy-3d-agent",
+      "repo": "meshy-dev/meshy-3d-agent",
       "category": "3D 與材質",
-      "published": "2026-10-20",
-      "score": 45.8606,
+      "published": "2026-11-17",
+      "score": 46.3398,
       "factors": {
         "visual": 0.45,
         "relevance": 1,
-        "growth": 0.027652973630742147,
-        "freshness": 0.008625699325576662,
-        "popularity": 0.6678107471418279
+        "growth": 0.060681541761209885,
+        "freshness": 0.15237670677555942,
+        "popularity": 0.4340523430789915
       },
       "exposures": 0,
       "penalty": 0
@@ -1001,61 +937,29 @@
       "repo": "willibrandon/pixel-plugin",
       "category": "像素與遊戲",
       "published": "2026-11-03",
-      "score": 45.1349,
+      "score": 46.2263,
       "factors": {
         "visual": 0.45,
         "relevance": 1,
-        "growth": 0.04093234023923564,
-        "freshness": 0.03450279730230665,
-        "popularity": 0.5298669717424284
+        "growth": 0.09765043881017482,
+        "freshness": 0.03125,
+        "popularity": 0.5304492682006646
       },
       "exposures": 0,
       "penalty": 0
     },
     {
-      "slug": "webgpu-threejs-tsl",
-      "repo": "dgreenheck/webgpu-claude-skill",
+      "slug": "holo-card-studio",
+      "repo": "EverettFish/holo-card-studio",
       "category": "3D 與材質",
-      "published": "2026-10-24",
-      "score": 45.0156,
+      "published": "2026-10-20",
+      "score": 46.002,
       "factors": {
         "visual": 0.45,
         "relevance": 1,
-        "growth": 0.004341005016328587,
-        "freshness": 0.012817739937619343,
-        "popularity": 0.6236529452178958
-      },
-      "exposures": 0,
-      "penalty": 0
-    },
-    {
-      "slug": "gimi-illustration",
-      "repo": "GiMi-Xiaomi/gimi-illustration-skill",
-      "category": "插畫與圖解",
-      "published": "2026-10-25",
-      "score": 44.5937,
-      "factors": {
-        "visual": 0.45,
-        "relevance": 1,
-        "growth": 0.006970576974091389,
-        "freshness": 0.014151932254123537,
-        "popularity": 0.5741977627521151
-      },
-      "exposures": 0,
-      "penalty": 0
-    },
-    {
-      "slug": "blender-production-skills",
-      "repo": "XliuXjianX/blender-production-skills",
-      "category": "3D 與材質",
-      "published": "2026-10-30",
-      "score": 44.3395,
-      "factors": {
-        "visual": 0.45,
-        "relevance": 1,
-        "growth": 0.02613308956814063,
-        "freshness": 0.023218660767764816,
-        "popularity": 0.49685996786935716
+        "growth": 0.03525676747552914,
+        "freshness": 0.0078125,
+        "popularity": 0.6679697566075273
       },
       "exposures": 0,
       "penalty": 0
@@ -1065,29 +969,109 @@
       "repo": "angrypenguinpng/blender-claymation-skill",
       "category": "3D 與材質",
       "published": "2026-11-19",
-      "score": 44.3105,
+      "score": 45.8201,
       "factors": {
         "visual": 0.45,
         "relevance": 1,
-        "growth": 0,
-        "freshness": 0.1682375240790445,
-        "popularity": 0.32869053529723746
+        "growth": 0.08640254862893729,
+        "freshness": 0.15237670677555942,
+        "popularity": 0.33064250275506873
       },
       "exposures": 0,
       "penalty": 0
     },
     {
-      "slug": "muyang-illustration",
-      "repo": "yokel1121/muyang-illustration-skills",
-      "category": "插畫與圖解",
-      "published": "2026-11-10",
-      "score": 44.2471,
+      "slug": "webgpu-threejs-tsl",
+      "repo": "dgreenheck/webgpu-claude-skill",
+      "category": "3D 與材質",
+      "published": "2026-10-24",
+      "score": 45.4674,
       "factors": {
         "visual": 0.45,
         "relevance": 1,
-        "growth": 0,
-        "freshness": 0.06900559460461327,
-        "popularity": 0.4712051714386245
+        "growth": 0.02777225485988684,
+        "freshness": 0.011609330383882408,
+        "popularity": 0.6237851505651554
+      },
+      "exposures": 0,
+      "penalty": 0
+    },
+    {
+      "slug": "guizang-material-illustration",
+      "repo": "op7418/guizang-material-illustration",
+      "category": "插畫與圖解",
+      "published": "2026-10-20",
+      "score": 45.407,
+      "factors": {
+        "visual": 0.45,
+        "relevance": 1,
+        "growth": 0.027994516574066056,
+        "freshness": 0.0078125,
+        "popularity": 0.622988883142517
+      },
+      "exposures": 0,
+      "penalty": 0
+    },
+    {
+      "slug": "imagegen-skills",
+      "repo": "Leonxlnx/imagegen-skills",
+      "category": "品牌與設計",
+      "published": "2026-10-20",
+      "score": 45.398,
+      "factors": {
+        "visual": 0.45,
+        "relevance": 1,
+        "growth": 0.12350642520341928,
+        "freshness": 0.0078125,
+        "popularity": 0.43106720749301236
+      },
+      "exposures": 0,
+      "penalty": 0
+    },
+    {
+      "slug": "spine-animation-ai",
+      "repo": "GenielabsOpenSource/spine-animation-ai",
+      "category": "像素與遊戲",
+      "published": "2026-10-25",
+      "score": 45.3621,
+      "factors": {
+        "visual": 0.45,
+        "relevance": 1,
+        "growth": 0.0388451805405217,
+        "freshness": 0.012817739937619343,
+        "popularity": 0.5892904530026146
+      },
+      "exposures": 0,
+      "penalty": 0
+    },
+    {
+      "slug": "blender-game-skills",
+      "repo": "majidmanzarpour/blender-game-skills",
+      "category": "3D 與材質",
+      "published": "2026-10-20",
+      "score": 45.2978,
+      "factors": {
+        "visual": 0.45,
+        "relevance": 1,
+        "growth": 0.09565024492648692,
+        "freshness": 0.0078125,
+        "popularity": 0.47676307319608624
+      },
+      "exposures": 0,
+      "penalty": 0
+    },
+    {
+      "slug": "blender-production-skills",
+      "repo": "XliuXjianX/blender-production-skills",
+      "category": "3D 與材質",
+      "published": "2026-10-30",
+      "score": 44.62,
+      "factors": {
+        "visual": 0.45,
+        "relevance": 1,
+        "growth": 0.04165653183496825,
+        "freshness": 0.02102969050988057,
+        "popularity": 0.49714428529631605
       },
       "exposures": 0,
       "penalty": 0
@@ -1097,13 +1081,45 @@
       "repo": "jonwheatley/pixel-path",
       "category": "像素與遊戲",
       "published": "2026-10-21",
-      "score": 43.7335,
+      "score": 44.486,
+      "factors": {
+        "visual": 0.45,
+        "relevance": 1,
+        "growth": 0.038174257292983085,
+        "freshness": 0.008625699325576662,
+        "popularity": 0.5093085326956263
+      },
+      "exposures": 0,
+      "penalty": 0
+    },
+    {
+      "slug": "gimi-illustration",
+      "repo": "GiMi-Xiaomi/gimi-illustration-skill",
+      "category": "插畫與圖解",
+      "published": "2026-10-25",
+      "score": 44.4342,
       "factors": {
         "visual": 0.45,
         "relevance": 1,
         "growth": 0,
-        "freshness": 0.009523544173472464,
-        "popularity": 0.5090614232931647
+        "freshness": 0.012817739937619343,
+        "popularity": 0.5741977627521151
+      },
+      "exposures": 0,
+      "penalty": 0
+    },
+    {
+      "slug": "muyang-illustration",
+      "repo": "yokel1121/muyang-illustration-skills",
+      "category": "插畫與圖解",
+      "published": "2026-11-10",
+      "score": 44.1496,
+      "factors": {
+        "visual": 0.45,
+        "relevance": 1,
+        "growth": 0,
+        "freshness": 0.0625,
+        "popularity": 0.4712051714386245
       },
       "exposures": 0,
       "penalty": 0
@@ -1113,12 +1129,12 @@
       "repo": "jtydhr88/comfyui-custom-node-skills",
       "category": "像素與遊戲",
       "published": "2026-10-20",
-      "score": 43.6558,
+      "score": 43.6436,
       "factors": {
         "visual": 0.45,
         "relevance": 1,
         "growth": 0,
-        "freshness": 0.008625699325576662,
+        "freshness": 0.0078125,
         "popularity": 0.5026435200135878
       },
       "exposures": 0,
@@ -1129,13 +1145,13 @@
       "repo": "greensock/gsap-skills",
       "category": "網頁與介面",
       "published": "2026-10-21",
-      "score": 43.0006,
+      "score": 42.9366,
       "factors": {
         "visual": 0.45,
         "relevance": 0.8,
-        "growth": 0.03862531663786848,
-        "freshness": 0.009523544173472464,
-        "popularity": 0.8585220905676643
+        "growth": 0.03602615296819963,
+        "freshness": 0.008625699325576662,
+        "popularity": 0.8586725109422891
       },
       "exposures": 0,
       "penalty": 0
@@ -1145,12 +1161,12 @@
       "repo": "EverettFish/ip_illustration_for_yourself",
       "category": "插畫與圖解",
       "published": "2026-12-02",
-      "score": 40.8467,
+      "score": 39.9848,
       "factors": {
         "visual": 0.45,
         "relevance": 1,
         "growth": 0,
-        "freshness": 0.6095068271022377,
+        "freshness": 0.5520447568369062,
         "popularity": 0.5204119982655925
       },
       "exposures": 1,
@@ -1161,12 +1177,12 @@
       "repo": "sahaib/ink-film",
       "category": "影像與影片",
       "published": "2026-11-18",
-      "score": 39.6836,
+      "score": 39.4681,
       "factors": {
         "visual": 0.45,
         "relevance": 0.9,
         "growth": 0,
-        "freshness": 0.15237670677555942,
+        "freshness": 0.13801118920922653,
         "popularity": 0.13979400086720378
       },
       "exposures": 0,
@@ -1177,12 +1193,12 @@
       "repo": "finktheartist/pixel-worlds",
       "category": "像素與遊戲",
       "published": "2026-12-03",
-      "score": 39.6824,
+      "score": 38.7307,
       "factors": {
         "visual": 0.45,
         "relevance": 1,
         "growth": 0,
-        "freshness": 0.6729500963161781,
+        "freshness": 0.6095068271022377,
         "popularity": 0.30881360887005516
       },
       "exposures": 1,
