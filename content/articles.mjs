@@ -582,3 +582,12 @@ assetSources.push({"file":"pixelcore-glasshouse.png","repo":"xikhar/pixelcore","
 import {newArticles as december8Articles} from "./new-2026-12-08.mjs";
 articles.unshift(...december8Articles);
 assetSources.push({"file":"plotter-iris.png","repo":"pasqualevitiello/plotter","url":"https://raw.githubusercontent.com/pasqualevitiello/plotter/a45da59517cac99d7905c3b25fc394858ed7a662/.github/assets/iris-aperture.png","title":"Pasquale Vitiello／Plotter 原作者光圈線稿示例（MIT）；非本站生成或實測","license":"MIT"});
+
+import {newArticles as december9Articles} from "./new-2026-12-09.mjs";
+articles.unshift(...december9Articles);
+import {applyDecember9Updates} from "./updates-2026-12-09.mjs";
+applyDecember9Updates(articles);
+assetSources.push({"file":"papercraft-pine-forest.jpg","repo":"xikhar/papercraft","url":"https://raw.githubusercontent.com/xikhar/papercraft/30e9aaff8aa244e2237f3ea8921952dcd2e8cda8/skills/papercraft/assets/gallery/pine-forest.jpg","title":"Shikhar／Papercraft 原作者來源遊戲的紙雕松林畫面（MIT）；非本站生成或實測","license":"MIT"});
+
+import {refreshDecember9SkillLinks} from "./updates-2026-12-09.mjs";
+refreshDecember9SkillLinks(articles);

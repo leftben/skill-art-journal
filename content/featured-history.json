@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-10-31",
-    "version": "1.0",
-    "slugs": [
-      "baoyu-skills",
-      "blender-agent-skills",
-      "srt-whiteboard-animation",
-      "brand-identity",
-      "diorama"
-    ]
-  },
-  {
     "date": "2026-11-03",
     "version": "1.0",
     "slugs": [
@@ -327,6 +316,17 @@
       "impeccable",
       "ui-ux-pro-max",
       "plotter"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "version": "1.0",
+    "slugs": [
+      "iart-motion-design",
+      "papercraft",
+      "sprite-gen",
+      "blender-agent-skills",
+      "diagram-design"
     ]
   }
 ]
