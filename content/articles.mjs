@@ -591,3 +591,10 @@ assetSources.push({"file":"papercraft-pine-forest.jpg","repo":"xikhar/papercraft
 
 import {refreshDecember9SkillLinks} from "./updates-2026-12-09.mjs";
 refreshDecember9SkillLinks(articles);
+
+import {applyDecember10Updates} from "./updates-2026-12-10.mjs";
+applyDecember10Updates(articles);
+
+import {newArticles as december10Articles} from "./new-2026-12-10.mjs";
+articles.unshift(...december10Articles);
+assetSources.push({"file":"procedural-art-rain.jpg","repo":"dogum/procedural-art","url":"https://raw.githubusercontent.com/dogum/procedural-art/6da017e35e474dab30dfe1ea25ed441f9c2b8125/docs/media/pt_rain.jpg","title":"Greg（dogum）／Procedural Art 原作者 Rain at blue hour：Python 色塊構圖與模擬油彩筆觸，Apache-2.0；非本站生成或實測","license":"Apache-2.0"});

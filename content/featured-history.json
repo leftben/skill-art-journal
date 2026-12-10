@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-11-03",
-    "version": "1.0",
-    "slugs": [
-      "mengto-illustration",
-      "scenario-skills",
-      "blender-agent-skills",
-      "taste-skill",
-      "pixel-plugin"
-    ]
-  },
-  {
     "date": "2026-11-04",
     "version": "1.0",
     "slugs": [
@@ -327,6 +316,17 @@
       "sprite-gen",
       "blender-agent-skills",
       "diagram-design"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "version": "1.0",
+    "slugs": [
+      "anidoodle",
+      "garden-skills",
+      "brand-identity",
+      "blender-agent-skills",
+      "procedural-art"
     ]
   }
 ]
