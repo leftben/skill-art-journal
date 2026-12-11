@@ -1,5 +1,6 @@
 // Editorial diagrams explain capabilities; they are not generated project results.
 export const illustrations = {
+ "shader-art-coding":{stages:[["concept","題材與構圖"],["material","形狀材質與光線"],["code","除錯與品質設定"]],summary:"以 GLSL 程式塑造畫面並調整材質光線，再檢查效能；本站功能示意，非作者成果或實測。"},
  "procedural-art":{stages:[["landscape","題材與真實山形"],["palette","構圖色塊與筆觸"],["frames","看圖修正與交付"]],summary:"用程式規劃構圖與筆觸，再反覆檢視後輸出；本站功能示意，非作者成果或實測。"},
  "papercraft":{stages:[["concept","題材與紙片造型"],["landscape","層疊場景與柔影"],["timeline","互動展開或短片"]],summary:"以程式安排紙片造型、場景與展開動作；本站功能示意，非作者成果或實測。"},
  "plotter":{stages:[["brief","把功能變成關係"],["sketch","線條刻度與構圖"],["timeline","檢查動作與備用圖"]],summary:"以幾何關係畫出功能，再安排動作；本站功能示意，非作者成果或實測。"},

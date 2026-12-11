@@ -598,3 +598,9 @@ applyDecember10Updates(articles);
 import {newArticles as december10Articles} from "./new-2026-12-10.mjs";
 articles.unshift(...december10Articles);
 assetSources.push({"file":"procedural-art-rain.jpg","repo":"dogum/procedural-art","url":"https://raw.githubusercontent.com/dogum/procedural-art/6da017e35e474dab30dfe1ea25ed441f9c2b8125/docs/media/pt_rain.jpg","title":"Greg（dogum）／Procedural Art 原作者 Rain at blue hour：Python 色塊構圖與模擬油彩筆觸，Apache-2.0；非本站生成或實測","license":"Apache-2.0"});
+
+import {applyDecember11Updates} from "./updates-2026-12-11.mjs";
+applyDecember11Updates(articles);
+import {newArticles as december11Articles} from "./new-2026-12-11.mjs";
+articles.unshift(...december11Articles);
+assetSources.push({"file":"shader-art-coding-still-life.png","repo":"gokayfem/shader-skills","url":"https://raw.githubusercontent.com/gokayfem/shader-skills/69352bd2edcb4a1cdaeb023edcf4edb8d15a8862/gallery/raymarch-sdf.png","title":"gokayfem／Shader Art Coding 原作者 Studio Still Life：以 GLSL 程序形狀、光線與材質渲染的靜物範例，MIT；非本站生成或實測","license":"MIT"});
