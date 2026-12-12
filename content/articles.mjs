@@ -604,3 +604,10 @@ applyDecember11Updates(articles);
 import {newArticles as december11Articles} from "./new-2026-12-11.mjs";
 articles.unshift(...december11Articles);
 assetSources.push({"file":"shader-art-coding-still-life.png","repo":"gokayfem/shader-skills","url":"https://raw.githubusercontent.com/gokayfem/shader-skills/69352bd2edcb4a1cdaeb023edcf4edb8d15a8862/gallery/raymarch-sdf.png","title":"gokayfem／Shader Art Coding 原作者 Studio Still Life：以 GLSL 程序形狀、光線與材質渲染的靜物範例，MIT；非本站生成或實測","license":"MIT"});
+
+import {applyDecember12Updates} from "./updates-2026-12-12.mjs";
+applyDecember12Updates(articles);
+import {newArticles as december12Articles} from "./new-2026-12-12.mjs";
+articles.unshift(...december12Articles);
+assetSources.push({"file":"pixelbolt-library.gif","repo":"skulitom/Pixelbolt","url":"https://raw.githubusercontent.com/skulitom/Pixelbolt/fd1e37f47e4124afceda4d17b14f12cd4a12c4f8/showcase/gallery/library.gif","title":"skulitom／Pixelbolt 原作者像素圖書館動畫：書櫃、吊燈與貓，MIT；非本站生成或實測","license":"MIT"});
+assetSources.push({"file":"geomeshy-crab.png","repo":"LucasLuchetta/GeoMeshy","url":"https://raw.githubusercontent.com/LucasLuchetta/GeoMeshy/6c61080385fcbc8b3dd648894e1d95e914961c24/docs/img/crab.png","title":"Lucas Luchetta／GeoMeshy 原作者 Mechanical crab 04 glow 多視角作品，MIT；非本站生成或實測","license":"MIT"});

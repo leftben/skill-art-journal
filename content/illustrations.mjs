@@ -1,5 +1,7 @@
 // Editorial diagrams explain capabilities; they are not generated project results.
 export const illustrations = {
+ "pixelbolt":{stages:[["sprites","預設與像素配方"],["timeline","調色與動作節奏"],["frames","看圖修正與圖集"]],summary:"以可編輯配方製作像素畫，檢查動畫再交付；本站功能示意，非作者成果或實測。"},
+ "geomeshy":{stages:[["concept","形狀與命名零件"],["mesh","程式建立真實幾何"],["frames","多視角與尺寸檢查"]],summary:"用程式搭建幾何，每輪檢查後匯出；本站功能示意，非作者成果或實測。"},
  "shader-art-coding":{stages:[["concept","題材與構圖"],["material","形狀材質與光線"],["code","除錯與品質設定"]],summary:"以 GLSL 程式塑造畫面並調整材質光線，再檢查效能；本站功能示意，非作者成果或實測。"},
  "procedural-art":{stages:[["landscape","題材與真實山形"],["palette","構圖色塊與筆觸"],["frames","看圖修正與交付"]],summary:"用程式規劃構圖與筆觸，再反覆檢視後輸出；本站功能示意，非作者成果或實測。"},
  "papercraft":{stages:[["concept","題材與紙片造型"],["landscape","層疊場景與柔影"],["timeline","互動展開或短片"]],summary:"以程式安排紙片造型、場景與展開動作；本站功能示意，非作者成果或實測。"},

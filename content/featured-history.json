@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-11-05",
-    "version": "1.0",
-    "slugs": [
-      "pixelfx",
-      "comfyui-mcp",
-      "codixel",
-      "brand-identity",
-      "ian-xiaohei"
-    ]
-  },
-  {
     "date": "2026-11-06",
     "version": "1.0",
     "slugs": [
@@ -326,6 +315,17 @@
       "papercraft",
       "shader-art-coding",
       "comfyui-mcp",
+      "mengto-illustration"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "version": "1.0",
+    "slugs": [
+      "sprite-stacking",
+      "arjun-blender-skills",
+      "creator-generalist",
+      "pixelbolt",
       "mengto-illustration"
     ]
   }
