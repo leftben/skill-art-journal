@@ -1,5 +1,7 @@
 // Editorial diagrams explain capabilities; they are not generated project results.
 export const illustrations = {
+"blender-procedural-animation":{"stages":[["storyboard","用途與關鍵姿勢"],["mesh","建模接觸與鏡頭"],["video","預覽檢查後交付"]],"summary":"以分工指南逐步製作 Blender 短片，先檢查姿勢與預覽再渲染；本站功能示意，非作者成果或實測。"},
+"mingfeng-pixel-art-studio":{"stages":[["palette","尺寸色盤與輪廓"],["sprites","角色瓦片與介面"],["frames","看圖修正與圖集"]],"summary":"從可編輯像素來源製作整套遊戲素材，檢查原尺寸與互動狀態；本站功能示意，非作者成果或實測。"},
  "pixelbolt":{stages:[["sprites","預設與像素配方"],["timeline","調色與動作節奏"],["frames","看圖修正與圖集"]],summary:"以可編輯配方製作像素畫，檢查動畫再交付；本站功能示意，非作者成果或實測。"},
  "geomeshy":{stages:[["concept","形狀與命名零件"],["mesh","程式建立真實幾何"],["frames","多視角與尺寸檢查"]],summary:"用程式搭建幾何，每輪檢查後匯出；本站功能示意，非作者成果或實測。"},
  "shader-art-coding":{stages:[["concept","題材與構圖"],["material","形狀材質與光線"],["code","除錯與品質設定"]],summary:"以 GLSL 程式塑造畫面並調整材質光線，再檢查效能；本站功能示意，非作者成果或實測。"},

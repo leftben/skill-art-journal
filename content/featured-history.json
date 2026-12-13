@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-11-06",
-    "version": "1.0",
-    "slugs": [
-      "sprite-gen",
-      "codixel",
-      "arjun-blender-skills",
-      "anatomy",
-      "pixel2motion"
-    ]
-  },
-  {
     "date": "2026-11-07",
     "version": "1.0",
     "slugs": [
@@ -327,6 +316,17 @@
       "creator-generalist",
       "pixelbolt",
       "mengto-illustration"
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "version": "1.0",
+    "slugs": [
+      "geomeshy",
+      "shader-art-coding",
+      "mingfeng-pixel-art-studio",
+      "line-art-animation",
+      "aseprite-ai-artist"
     ]
   }
 ]

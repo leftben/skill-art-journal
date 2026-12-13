@@ -611,3 +611,9 @@ import {newArticles as december12Articles} from "./new-2026-12-12.mjs";
 articles.unshift(...december12Articles);
 assetSources.push({"file":"pixelbolt-library.gif","repo":"skulitom/Pixelbolt","url":"https://raw.githubusercontent.com/skulitom/Pixelbolt/fd1e37f47e4124afceda4d17b14f12cd4a12c4f8/showcase/gallery/library.gif","title":"skulitom／Pixelbolt 原作者像素圖書館動畫：書櫃、吊燈與貓，MIT；非本站生成或實測","license":"MIT"});
 assetSources.push({"file":"geomeshy-crab.png","repo":"LucasLuchetta/GeoMeshy","url":"https://raw.githubusercontent.com/LucasLuchetta/GeoMeshy/6c61080385fcbc8b3dd648894e1d95e914961c24/docs/img/crab.png","title":"Lucas Luchetta／GeoMeshy 原作者 Mechanical crab 04 glow 多視角作品，MIT；非本站生成或實測","license":"MIT"});
+
+import {applyDecember13Updates} from "./updates-2026-12-13.mjs";
+applyDecember13Updates(articles);
+import {newArticles as december13Articles} from "./new-2026-12-13.mjs";
+articles.unshift(...december13Articles);
+assetSources.push({"file":"mingfeng-pixel-art-studio-hud.png","repo":"MingfengHong/pixel-art-studio","url":"https://raw.githubusercontent.com/MingfengHong/pixel-art-studio/f5e5099f20eed1d13065e3900bcf2d1511e4eb44/skills/pixel-art-studio/assets/examples/side-scroller/hud/screens/hud.png","title":"MingfengHong／Pixel Art Studio 作者原創橫向卷軸場景與遊戲 HUD，MIT；非本站生成或實測","license":"MIT"});
