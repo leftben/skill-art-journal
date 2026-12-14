@@ -617,3 +617,9 @@ applyDecember13Updates(articles);
 import {newArticles as december13Articles} from "./new-2026-12-13.mjs";
 articles.unshift(...december13Articles);
 assetSources.push({"file":"mingfeng-pixel-art-studio-hud.png","repo":"MingfengHong/pixel-art-studio","url":"https://raw.githubusercontent.com/MingfengHong/pixel-art-studio/f5e5099f20eed1d13065e3900bcf2d1511e4eb44/skills/pixel-art-studio/assets/examples/side-scroller/hud/screens/hud.png","title":"MingfengHong／Pixel Art Studio 作者原創橫向卷軸場景與遊戲 HUD，MIT；非本站生成或實測","license":"MIT"});
+
+import {applyDecember14Updates} from "./updates-2026-12-14.mjs";
+applyDecember14Updates(articles);
+import {newArticles as december14Articles} from "./new-2026-12-14.mjs";
+articles.unshift(...december14Articles);
+assetSources.push({"file":"inkworks-engine-figure.webp","repo":"Moh4696/inkworks-skill","url":"https://raw.githubusercontent.com/Moh4696/inkworks-skill/8769b7d4191088a94448294d7bd28ae84d34906c/examples/engine-figure.webp","title":"exploraX／Inkworks 原作者四缸引擎工程圖頁面，MIT；非本站生成或實測","license":"MIT"});

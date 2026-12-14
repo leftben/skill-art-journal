@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-11-07",
-    "version": "1.0",
-    "slugs": [
-      "sprite-gen",
-      "arjun-blender-skills",
-      "logo-design",
-      "diagram-design",
-      "spritecook-skills"
-    ]
-  },
-  {
     "date": "2026-11-08",
     "version": "1.0",
     "slugs": [
@@ -327,6 +316,17 @@
       "mingfeng-pixel-art-studio",
       "line-art-animation",
       "aseprite-ai-artist"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "version": "1.0",
+    "slugs": [
+      "geomeshy",
+      "inkworks",
+      "pixelfx",
+      "codixel",
+      "claude-animation-skills"
     ]
   }
 ]
