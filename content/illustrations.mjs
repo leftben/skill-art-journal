@@ -1,5 +1,6 @@
 // Editorial diagrams explain capabilities; they are not generated project results.
 export const illustrations = {
+"generative-illustration":{"stages":[["concept","觀點與獨立元素"],["timeline","構圖因果與節奏"],["video","逐格檢查再交付"]],"summary":"將獨立插畫素材用程式編排成短片；本站功能示意，非作者成果或實測。"},
 "inkworks":{"stages":[["mesh","機構零件與運動"],["graph","相位標籤與控制"],["video","互動頁與選用短片"]],"summary":"用程式把機構運轉、工程標籤和互動控制放在同一頁；本站功能示意，非作者成果或實測。"},
 "blender-procedural-animation":{"stages":[["storyboard","用途與關鍵姿勢"],["mesh","建模接觸與鏡頭"],["video","預覽檢查後交付"]],"summary":"以分工指南逐步製作 Blender 短片，先檢查姿勢與預覽再渲染；本站功能示意，非作者成果或實測。"},
 "mingfeng-pixel-art-studio":{"stages":[["palette","尺寸色盤與輪廓"],["sprites","角色瓦片與介面"],["frames","看圖修正與圖集"]],"summary":"從可編輯像素來源製作整套遊戲素材，檢查原尺寸與互動狀態；本站功能示意，非作者成果或實測。"},

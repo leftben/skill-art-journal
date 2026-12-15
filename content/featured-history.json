@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-11-08",
-    "version": "1.0",
-    "slugs": [
-      "3dicon",
-      "diorama",
-      "baoyu-skills",
-      "claude-animation-skills",
-      "blender-agent-skills"
-    ]
-  },
-  {
     "date": "2026-11-09",
     "version": "1.0",
     "slugs": [
@@ -327,6 +316,17 @@
       "pixelfx",
       "codixel",
       "claude-animation-skills"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "version": "1.0",
+    "slugs": [
+      "claude-animation-skills",
+      "pixelcore",
+      "generative-illustration",
+      "shader-art-coding",
+      "arjun-blender-skills"
     ]
   }
 ]

@@ -623,3 +623,10 @@ applyDecember14Updates(articles);
 import {newArticles as december14Articles} from "./new-2026-12-14.mjs";
 articles.unshift(...december14Articles);
 assetSources.push({"file":"inkworks-engine-figure.webp","repo":"Moh4696/inkworks-skill","url":"https://raw.githubusercontent.com/Moh4696/inkworks-skill/8769b7d4191088a94448294d7bd28ae84d34906c/examples/engine-figure.webp","title":"exploraX／Inkworks 原作者四缸引擎工程圖頁面，MIT；非本站生成或實測","license":"MIT"});
+
+import {newArticles as december15Articles} from "./new-2026-12-15.mjs";
+articles.unshift(...december15Articles);
+import {applyDecember15Updates} from "./updates-2026-12-15.mjs";
+import december15Snapshot from "./snapshot.json" with {type:"json"};
+applyDecember15Updates(articles,december15Snapshot);
+assetSources.push({"file":"generative-illustration-showcase.gif","repo":"iart-ai/generative-illustration-skills","url":"https://raw.githubusercontent.com/iart-ai/generative-illustration-skills/0663e9c405ebb3d9f06bdfbe212ab977a096ddd5/showcase.gif","title":"iart.ai 原作者動態插畫展示（MIT）；非本站生成或實測","license":"MIT"});
