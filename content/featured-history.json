@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-11-09",
-    "version": "1.0",
-    "slugs": [
-      "3dicon",
-      "claude-animation-skills",
-      "rossark-motion",
-      "arjun-blender-skills",
-      "aseprite-ai-artist"
-    ]
-  },
-  {
     "date": "2026-11-10",
     "version": "1.0",
     "slugs": [
@@ -327,6 +316,17 @@
       "generative-illustration",
       "shader-art-coding",
       "arjun-blender-skills"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "version": "1.0",
+    "slugs": [
+      "impeccable",
+      "ui-ux-pro-max",
+      "spritecast",
+      "sprite-stacking",
+      "blender-agent-skills"
     ]
   }
 ]

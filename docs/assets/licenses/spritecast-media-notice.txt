@@ -1,0 +1,9 @@
+SpriteCast author example image: https://raw.githubusercontent.com/Sunghwan0112/spritecast/7f40a7e6bcf4b68ee58791a9bd5e30ba1115bdd3/docs/chibi-pixel.gif
+Author: Sunghwan Baek. Non-site-generated, not tested by this journal.
+Pinned README: https://github.com/Sunghwan0112/spritecast/blob/7f40a7e6bcf4b68ee58791a9bd5e30ba1115bdd3/README.md
+
+## License
+MIT - the code and the examples (pictures, strips and the rain girl's rigged model alike). three.js (bundled in `skills/spritecast/scripts/vendor/three`) is MIT, © three.js authors. The effects in `skills/spritecast/effects/pvfx` are PVFX Foundry by Pixel VFX Studio, CC0 1.0 (its LICENSE.txt there). The moves in `skills/spritecast/motions` are CC0 1.0: Quaternius's Universal Animation Library 1 and 2 (Standard) by Quaternius, and RobotExpressive by Tomás Laulhé (converted by Don McCurdy for three.js) - their license and readme files there. The smooth effects' pictures in `skills/spritecast/effects/smooth` are from Kenney's Particle Pack (kenney.nl), CC0 1.0 (License-Kenney.txt there); the slash bands there were made here. The pistol in `skills/spritecast/props` was made with Tripo from words and is MIT with the rest; the other weapons there are Quaternius's Low Poly Medieval Weapons, CC0 1.0 (its README there).
+
+
+Full MIT license: spritecast-MIT.txt

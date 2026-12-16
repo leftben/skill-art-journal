@@ -630,3 +630,9 @@ import {applyDecember15Updates} from "./updates-2026-12-15.mjs";
 import december15Snapshot from "./snapshot.json" with {type:"json"};
 applyDecember15Updates(articles,december15Snapshot);
 assetSources.push({"file":"generative-illustration-showcase.gif","repo":"iart-ai/generative-illustration-skills","url":"https://raw.githubusercontent.com/iart-ai/generative-illustration-skills/0663e9c405ebb3d9f06bdfbe212ab977a096ddd5/showcase.gif","title":"iart.ai 原作者動態插畫展示（MIT）；非本站生成或實測","license":"MIT"});
+
+import {newArticles as december16Articles} from "./new-2026-12-16.mjs";
+articles.unshift(...december16Articles);
+import {applyDecember16Updates} from "./updates-2026-12-16.mjs";
+applyDecember16Updates(articles);
+assetSources.push({"file":"spritecast-chibi-pixel.gif","repo":"Sunghwan0112/spritecast","url":"https://raw.githubusercontent.com/Sunghwan0112/spritecast/7f40a7e6bcf4b68ee58791a9bd5e30ba1115bdd3/docs/chibi-pixel.gif","title":"Sunghwan Baek／SpriteCast 原作者四個 Q 版像素角色行走示例，MIT；非本站生成或實測","license":"MIT"});

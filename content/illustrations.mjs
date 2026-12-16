@@ -1,5 +1,6 @@
 // Editorial diagrams explain capabilities; they are not generated project results.
 export const illustrations = {
+"spritecast":{"stages":[["mesh","姿勢視角與陰影"],["sprites","按畫風生成角色"],["frames","逐格修整與交付"]],"summary":"以 3D 姿勢引導角色重畫並整理動畫；本站功能示意，非作者成果或實測。"},
 "generative-illustration":{"stages":[["concept","觀點與獨立元素"],["timeline","構圖因果與節奏"],["video","逐格檢查再交付"]],"summary":"將獨立插畫素材用程式編排成短片；本站功能示意，非作者成果或實測。"},
 "inkworks":{"stages":[["mesh","機構零件與運動"],["graph","相位標籤與控制"],["video","互動頁與選用短片"]],"summary":"用程式把機構運轉、工程標籤和互動控制放在同一頁；本站功能示意，非作者成果或實測。"},
 "blender-procedural-animation":{"stages":[["storyboard","用途與關鍵姿勢"],["mesh","建模接觸與鏡頭"],["video","預覽檢查後交付"]],"summary":"以分工指南逐步製作 Blender 短片，先檢查姿勢與預覽再渲染；本站功能示意，非作者成果或實測。"},
