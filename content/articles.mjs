@@ -636,3 +636,9 @@ articles.unshift(...december16Articles);
 import {applyDecember16Updates} from "./updates-2026-12-16.mjs";
 applyDecember16Updates(articles);
 assetSources.push({"file":"spritecast-chibi-pixel.gif","repo":"Sunghwan0112/spritecast","url":"https://raw.githubusercontent.com/Sunghwan0112/spritecast/7f40a7e6bcf4b68ee58791a9bd5e30ba1115bdd3/docs/chibi-pixel.gif","title":"Sunghwan Baek／SpriteCast 原作者四個 Q 版像素角色行走示例，MIT；非本站生成或實測","license":"MIT"});
+
+import {newArticles as december17Articles} from "./new-2026-12-17.mjs";
+articles.unshift(...december17Articles);
+import {applyDecember17Updates} from "./updates-2026-12-17.mjs";
+applyDecember17Updates(articles);
+assetSources.push({"file":"oil-motion-author.webp","repo":"oil-oil/oil-motion","url":"https://raw.githubusercontent.com/oil-oil/oil-motion/e89f2344c6f532d3da2c71e66ddf84c801cc1662/assets/readme/source/hero-illustration-crop-v1.webp","title":"Lin Zhihuang／Oil Motion 原作者流程概念插畫：以旋鈕控制手機連續影格，MIT；不是實際動畫成果或本站生成","license":"MIT"});

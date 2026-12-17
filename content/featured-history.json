@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-11-10",
-    "version": "1.0",
-    "slugs": [
-      "dream-loop",
-      "blender-agent-skills",
-      "pixelfx",
-      "srt-whiteboard-animation",
-      "muyang-illustration"
-    ]
-  },
-  {
     "date": "2026-11-11",
     "version": "1.0",
     "slugs": [
@@ -327,6 +316,17 @@
       "spritecast",
       "sprite-stacking",
       "blender-agent-skills"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "version": "1.0",
+    "slugs": [
+      "diagram-design",
+      "oil-motion",
+      "iart-motion-design",
+      "plotter",
+      "sprite-gen"
     ]
   }
 ]
