@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-11-11",
-    "version": "1.0",
-    "slugs": [
-      "mengto-illustration",
-      "impeccable",
-      "taste-skill",
-      "blender-agent-skills",
-      "brand-identity"
-    ]
-  },
-  {
     "date": "2026-11-12",
     "version": "1.0",
     "slugs": [
@@ -327,6 +316,17 @@
       "iart-motion-design",
       "plotter",
       "sprite-gen"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "version": "1.0",
+    "slugs": [
+      "taste-skill",
+      "garden-skills",
+      "anidoodle",
+      "blender-agent-skills",
+      "image-to-live2d"
     ]
   }
 ]
