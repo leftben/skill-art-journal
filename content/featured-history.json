@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-11-12",
-    "version": "1.0",
-    "slugs": [
-      "claude-drawing",
-      "ui-ux-pro-max",
-      "pixelfx",
-      "iart-motion-design",
-      "diagram-design"
-    ]
-  },
-  {
     "date": "2026-11-13",
     "version": "1.0",
     "slugs": [
@@ -327,6 +316,17 @@
       "anidoodle",
       "blender-agent-skills",
       "image-to-live2d"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "version": "1.0",
+    "slugs": [
+      "papercraft",
+      "comfyui-mcp",
+      "sprite-stacking",
+      "brand-identity",
+      "diagram-design"
     ]
   }
 ]
