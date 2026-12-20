@@ -650,3 +650,8 @@ applyDecember18Updates(articles);
 
 import {applyDecember19Updates} from "./updates-2026-12-19.mjs";
 applyDecember19Updates(articles);
+
+import {newArticles as december20Articles} from "./new-2026-12-20.mjs";
+articles.unshift(...december20Articles);
+import {applyDecember20Updates} from "./updates-2026-12-20.mjs";
+applyDecember20Updates(articles);

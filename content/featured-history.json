@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-11-13",
-    "version": "1.0",
-    "slugs": [
-      "diorama",
-      "claude-drawing",
-      "creator-generalist",
-      "mengto-illustration",
-      "comfyui-mcp"
-    ]
-  },
-  {
     "date": "2026-11-14",
     "version": "1.0",
     "slugs": [
@@ -327,6 +316,17 @@
       "sprite-stacking",
       "brand-identity",
       "diagram-design"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "version": "1.0",
+    "slugs": [
+      "mengto-illustration",
+      "creator-generalist",
+      "pixelbolt",
+      "pixelcore",
+      "blender-cinematic-loops"
     ]
   }
 ]

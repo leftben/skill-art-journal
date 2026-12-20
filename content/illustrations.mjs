@@ -1,5 +1,6 @@
 // Editorial diagrams explain capabilities; they are not generated project results.
 export const illustrations = {
+"blender-cinematic-loops":{stages:[["concept","動作與鏡頭規劃"],["frames","低解析與接縫檢查"],["video","成片與製作拆解"]],summary:"用 Blender 規劃循環短片、驗證動態並交付可編輯場景；本站功能示意，非作者成果或實測。"},
 "image-to-live2d":{"stages":[["character","原畫與角度參考"],["mesh","拆分補畫與動作"],["frames","檢查後交付模型"]],"summary":"從單張立繪拆分角色、補畫遮擋並檢查表情手勢；本站功能示意，非作者作品或實測。"},
 "oil-motion":{"stages":[["frames","確認連續畫面"],["timeline","整理與壓縮影片"],["prototype","接上滾動或拖曳"]],"summary":"把影片或連續影格接上網頁操作；本站功能示意，非作者成果或實測。"},
 "spritecast":{"stages":[["mesh","姿勢視角與陰影"],["sprites","按畫風生成角色"],["frames","逐格修整與交付"]],"summary":"以 3D 姿勢引導角色重畫並整理動畫；本站功能示意，非作者成果或實測。"},
