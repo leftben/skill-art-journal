@@ -1,5 +1,6 @@
 // Editorial diagrams explain capabilities; they are not generated project results.
 export const illustrations = {
+"spotkit":{stages:[["concept","功能與視覺關係"],["prototype","選構圖與統一規格"],["frames","檢查並交付 SVG"]],summary:"由功能描述製作一致的向量插畫；本站功能示意，非作者成果或實測。"},
 "blender-cinematic-loops":{stages:[["concept","動作與鏡頭規劃"],["frames","低解析與接縫檢查"],["video","成片與製作拆解"]],summary:"用 Blender 規劃循環短片、驗證動態並交付可編輯場景；本站功能示意，非作者成果或實測。"},
 "image-to-live2d":{"stages":[["character","原畫與角度參考"],["mesh","拆分補畫與動作"],["frames","檢查後交付模型"]],"summary":"從單張立繪拆分角色、補畫遮擋並檢查表情手勢；本站功能示意，非作者作品或實測。"},
 "oil-motion":{"stages":[["frames","確認連續畫面"],["timeline","整理與壓縮影片"],["prototype","接上滾動或拖曳"]],"summary":"把影片或連續影格接上網頁操作；本站功能示意，非作者成果或實測。"},

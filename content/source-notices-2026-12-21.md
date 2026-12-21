@@ -1,0 +1,1 @@
+Spotkit 原作者圖：examples/contact-light.svg，固定來源 f9b6a611e14c68a88fae44b4c67777a25b9c1d2c；十二張產品功能向量插畫，不是本站生成或實測。專案 MIT 全文及內含 Phosphor Icons MIT 全文保存於 public/assets/licenses/Devesh-Shirsath--spotkit.txt。README 列明範例與圖示來源，未使用外部網站照片。其餘既有圖片與授權保持原紀錄。
