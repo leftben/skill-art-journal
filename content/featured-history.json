@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-11-15",
-    "version": "1.0",
-    "slugs": [
-      "garden-skills",
-      "arjun-blender-skills",
-      "sprite-gen",
-      "creator-generalist",
-      "emil-animation"
-    ]
-  },
-  {
     "date": "2026-11-16",
     "version": "1.0",
     "slugs": [
@@ -327,6 +316,17 @@
       "spotkit",
       "papercraft",
       "aseprite-ai-artist"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "version": "1.0",
+    "slugs": [
+      "scenario-skills",
+      "geomeshy",
+      "mengto-illustration",
+      "pixelfx",
+      "linejig"
     ]
   }
 ]

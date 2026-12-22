@@ -661,3 +661,8 @@ articles.unshift(...december21Articles);
 import {applyDecember21Updates} from "./updates-2026-12-21.mjs";
 applyDecember21Updates(articles);
 assetSources.push({"file":"spotkit-contact-light.svg","repo":"Devesh-Shirsath/spotkit","url":"https://raw.githubusercontent.com/Devesh-Shirsath/spotkit/f9b6a611e14c68a88fae44b4c67777a25b9c1d2c/examples/contact-light.svg","title":"Devesh Shirsath／Spotkit 原作者十二張產品功能 SVG 插畫，MIT；Phosphor 圖示 MIT；非本站生成或實測","license":"MIT"});
+
+import {newArticles as december22Articles} from "./new-2026-12-22.mjs";
+articles.unshift(...december22Articles);
+import {applyDecember22Updates} from "./updates-2026-12-22.mjs";
+applyDecember22Updates(articles);
