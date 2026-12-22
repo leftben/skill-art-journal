@@ -3,3 +3,14 @@ const heads={"anthropics/skills":{"sha":"c82f95bc9d46711013adb11f692bcd915f559ce
 const paths={"google-labs-code/stitch-skills":"plugins/stitch-build/skills/react-components/SKILL.md","nextlevelbuilder/ui-ux-pro-max-skill":".claude/skills/ui-ux-pro-max/SKILL.md","remotion-dev/skills":"skills/remotion-best-practices/SKILL.md","artokun/comfyui-mcp":"plugin/skills/report-bug/SKILL.md","CloudAI-X/threejs-skills":"skills/threejs-exporters/SKILL.md","SpriteCook/skills":"skills/spritecook-generate-sprites/SKILL.md","pbakaus/impeccable":".agents/skills/impeccable/SKILL.md","meshy-dev/meshy-3d-agent":"skills/meshy-3d-generation/SKILL.md"};
 export function applyDecember22Updates(articles){for(const [slug,u] of Object.entries(updates)){const a=articles.find(a=>a.slug===slug);if(!a)throw Error(slug);const h=heads[u.repo];a.update=(a.update?a.update+'\n\n':'')+'2026-12-22：'+u.text;a.updated='2026-12-22';a.skill='https://github.com/'+u.repo+'/blob/'+h.sha+'/'+paths[u.repo];a.source='https://github.com/'+u.repo+'/blob/'+h.sha+'/README.md';a.extraSource='https://github.com/'+u.repo+'/compare/'+h.previous+'...'+h.sha;a.extraSourceLabel='本次核實的預設分支差異';}}
 
+
+// Keep the main article text consistent with the substantive revisions above.
+export function refreshDecember22Body(articles){
+ const three=articles.find(a=>a.slug==='threejs-skills');
+ three.dek=three.dek.replace('十三項','十八項');
+ three.process=three.process.replace('r186','r188')+' 新增的 WebXR、標籤、物理、音訊與匯出指南，讓展示能接到更完整的互動與交付。';
+ three.caveat=three.caveat.replace('十三項技能不是十三個成品','十八項技能不是十八個成品');
+ const sprite=articles.find(a=>a.slug==='spritecook-skills');
+ sprite.caveat=sprite.caveat.replace('目前分支提交日期為 10-20。54 星屬於整個合集，仍是小眾工具。','首次核對時分支提交日期為 10-20、54 星；最新星數與變更另見本次快照及更新段落。');
+}
+

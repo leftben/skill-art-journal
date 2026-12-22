@@ -666,3 +666,4 @@ import {newArticles as december22Articles} from "./new-2026-12-22.mjs";
 articles.unshift(...december22Articles);
 import {applyDecember22Updates} from "./updates-2026-12-22.mjs";
 applyDecember22Updates(articles);
+import {refreshDecember22Body} from "./updates-2026-12-22.mjs"; refreshDecember22Body(articles);
