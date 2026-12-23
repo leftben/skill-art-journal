@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-11-16",
-    "version": "1.0",
-    "slugs": [
-      "diorama",
-      "pixel-asset-master",
-      "baoyu-skills",
-      "anidoodle",
-      "claude-animation-skills"
-    ]
-  },
-  {
     "date": "2026-11-17",
     "version": "1.0",
     "slugs": [
@@ -327,6 +316,17 @@
       "mengto-illustration",
       "pixelfx",
       "linejig"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "version": "1.0",
+    "slugs": [
+      "claude-animation-skills",
+      "arjun-blender-skills",
+      "pixelcore",
+      "blender-procedural-animation",
+      "vivid-illustration"
     ]
   }
 ]

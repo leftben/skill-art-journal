@@ -1,0 +1,47 @@
+const updates=[
+  [
+    "stitch-skills",
+    "google-labs-code/stitch-skills",
+    "plugins/stitch-design/skills/extract-static-html/SKILL.md",
+    "靜態 HTML 的圖片內嵌修正屬性邊界判斷，避免把其他屬性裡的字樣誤認為圖片來源。例如保存含自訂 data 屬性的品牌頁時，可減少輸出錯圖。這是擷取腳本修正；沿用 Node、Puppeteer／原有瀏覽器工具與 Stitch 設定，沒有新增必要付費服務。"
+  ],
+  [
+    "ui-ux-pro-max",
+    "nextlevelbuilder/ui-ux-pro-max-skill",
+    ".claude/skills/design/SKILL.md",
+    "Logo 生成新增明確選用的 WorldRouter 供應商，預設仍是 Gemini；WorldRouter 需要獨立 API 金鑰，預設模型為 gpt-image-2，指南提醒非正方形比例目前可能仍回傳正方形。例如品牌設計師可比較不同供應商的標誌草案，但費用依供應商即時價格，本站沒有呼叫。也修正重複搜尋的狀態、空長度資料與 HTML 行內樣式的檢查範圍，減少把附近文字誤當 CSS。沿用 Python 與助手環境。"
+  ],
+  [
+    "diagram-design",
+    "cathrynlavery/diagram-design",
+    "skills/diagram-design/SKILL.md",
+    "新增 Timeline 的 Route strip 語意模式：沿線資產依真實距離擺放站點，附三個例子、斷線規則與幾何檢查。例如把道路里程與設施位置畫在同一條路線。長泳道會約每 400 單位重複淡色名稱；架構圖的連線要求有程式證據及主張清單。匯出遇到檢查問題會先停止，rgb 色彩也納入品牌色盤檢查。適合技術文件與資訊設計；沿用瀏覽器、Python 與助手，無新增必要生圖服務。"
+  ],
+  [
+    "comfyui-mcp",
+    "artokun/comfyui-mcp",
+    "plugin/skills/report-bug/SKILL.md",
+    "新增桌面常駐應用的設定入口，協助安裝、登入、切換 ComfyUI 與助手及更新；這是專案的新配套，本站沒有安裝。面板改善斷線後保留目前工作流、過大的圖片傳送與 API 工作流匯入後的編輯；當畫布已變更而拒絕執行時，不再自動重試。例如渲染途中重新連線，後續編輯更能留在已核對的畫布。另提供七項工具的觀察端點。仍需現有 ComfyUI、模型硬體與 Node；本機模型與付費推論的成本分開，外部供應商方案另計。"
+  ],
+  [
+    "blender-skills",
+    "EL4CTEO/blender-skills",
+    "skills/blender-pipeline-automation/SKILL.md",
+    "2.1.2 修正批次轉檔的數字參數：例如 export_image_quality=85 會按數字交給匯出器，避免每個檔案都因型別錯誤失敗。骨架檢查在選到非骨架或非網格物件時，也會清楚指出輸入問題。適合批次交付模型的美術與工具開發者；沿用 Blender、Python 與助手，沒有新增必要付費 API。這是工具修正，不是新增建模能力，本站未執行。"
+  ],
+  [
+    "impeccable",
+    "pbakaus/impeccable",
+    ".agents/skills/impeccable/SKILL.md",
+    "Journeys 新增建立／停用分享連結，清單可沿用助手工具的篩選條件，遇到無權使用時回報具體原因；結束時會保留使用者接手的分頁。例如團隊可分享一段使用流程的檢查結果，再於不需要時關閉連結，需相應帳號與服務權限。Codex 角色檔案改放正確的 .codex/agents 位置，並修正全域 Skill 路徑。這是 main 核實內容，渠道同步依版本；沿用原有助手與服務費用，本站沒有更新本機 Skills。"
+  ],
+  [
+    "pixelbolt",
+    "skulitom/Pixelbolt",
+    "skills/pixelbolt-pixel-art/SKILL.md",
+    "新增 forms 繪製方式，以輪廓、肢體和橢圓套用單一光源、投影、材質與外框；較大的生物可用簡單體塊組成 sculpt，從不同方向渲染。例如製作 48×48 漁夫、會停棲的貓頭鷹或多方向石像。角色閒置可加短動作，步行可讓衣物擺動，並修正雙腳步距與身體起伏。CLI／MCP 的回覆會要求比較早期草稿，再做兩輪重畫，動圖還要檢查動作銜接。適合像素遊戲美術；沿用 Node 20+／瀏覽器，無強制付費生成 API。作者評比數字不是本站測試，main 能力也可能先於發行版。"
+  ]
+];
+const heads={"google-labs-code/stitch-skills":{"repo":"google-labs-code/stitch-skills","url":"https://github.com/google-labs-code/stitch-skills","stars":18749,"delta":91,"forks":1660,"pushed_at":"2026-12-22T04:53:56Z","previous_pushed_at":"2026-12-21T19:22:55Z","archived":false,"default_branch":"main","description":"A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.","license":"Apache-2.0","created_at":"2026-01-16T17:17:17Z","source":"https://api.github.com/repos/google-labs-code/stitch-skills","first_observed_at_utc":"2026-10-18T00:29:35.8769577Z","observed_at_utc":"2026-12-23T00:32:59.825Z","previous_observed_at_utc":"2026-12-22T00:35:38.615Z","default_branch_head":"5f0a59a4b58fd4e1eac60b95447bfb8005412902","default_branch_head_date":"2026-12-22T04:53:56Z","previous_default_branch_head":"a8e401c0f3d628b5081b9961ed6c599711cc09df","default_branch_changed":true},"nextlevelbuilder/ui-ux-pro-max-skill":{"repo":"nextlevelbuilder/ui-ux-pro-max-skill","url":"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill","stars":167316,"delta":841,"forks":17501,"pushed_at":"2026-12-22T22:04:45Z","previous_pushed_at":"2026-12-21T19:05:57Z","archived":false,"default_branch":"main","description":"An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.","license":"MIT","created_at":"2025-11-30T11:36:31Z","source":"https://api.github.com/repos/nextlevelbuilder/ui-ux-pro-max-skill","first_observed_at_utc":"2026-10-18T00:29:35.8769577Z","observed_at_utc":"2026-12-23T00:32:59.825Z","previous_observed_at_utc":"2026-12-22T00:35:38.219Z","default_branch_head":"dfb47a4fd6861a50da10e1591ea78d74fe583e1b","default_branch_head_date":"2026-12-22T22:04:44Z","previous_default_branch_head":"80b938ed4c823726fc5bc43bd69fb4c2e7b5ef14","default_branch_changed":true},"cathrynlavery/diagram-design":{"repo":"cathrynlavery/diagram-design","url":"https://github.com/cathrynlavery/diagram-design","stars":83614,"delta":205,"forks":5650,"pushed_at":"2026-12-22T19:59:33Z","previous_pushed_at":"2026-12-21T20:22:16Z","archived":false,"default_branch":"main","description":"Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.","license":"MIT","created_at":"2026-04-16T18:01:16Z","source":"https://api.github.com/repos/cathrynlavery/diagram-design","first_observed_at_utc":"2026-10-18T00:29:35.8769577Z","observed_at_utc":"2026-12-23T00:33:01.127Z","previous_observed_at_utc":"2026-12-22T00:35:38.192Z","default_branch_head":"aadb0331b392a43329d6bae45f5976e22a519a24","default_branch_head_date":"2026-12-22T19:59:32Z","previous_default_branch_head":"95425ddeaa260935288e498ac36f1a8a7cbd90e6","default_branch_changed":true},"artokun/comfyui-mcp":{"repo":"artokun/comfyui-mcp","url":"https://github.com/artokun/comfyui-mcp","stars":1029,"delta":4,"forks":166,"pushed_at":"2026-12-23T00:28:26Z","previous_pushed_at":"2026-12-22T00:31:42Z","archived":false,"default_branch":"main","description":"Local-first, agent-native control plane for ComfyUI — MCP server + sidebar agent that generates images, video & audio, authors and runs workflows, and edits your live graph in natural language on ANY LLM (Claude, ChatGPT, Gemini, offline Ollama, or any hosted model). 38 MCP tools, 42 AI skills, 56 installer packs. Local, LAN, VPS, or Comfy Cloud.","license":"MIT","created_at":"2026-02-15T17:08:48Z","source":"https://api.github.com/repos/artokun/comfyui-mcp","first_observed_at_utc":"2026-10-18T00:29:35.8769577Z","observed_at_utc":"2026-12-23T00:33:01.327Z","previous_observed_at_utc":"2026-12-22T00:35:38.278Z","default_branch_head":"f613f898ad8663979f221c3092f5e7402d6ca1ba","default_branch_head_date":"2026-12-23T00:28:25Z","previous_default_branch_head":"4498b63c839fd7b1259b1b537524d165a2fc28fc","default_branch_changed":true},"EL4CTEO/blender-skills":{"repo":"EL4CTEO/blender-skills","url":"https://github.com/EL4CTEO/blender-skills","stars":7111,"delta":77,"forks":628,"pushed_at":"2026-12-22T22:58:50Z","previous_pushed_at":"2026-12-16T15:04:16Z","archived":false,"default_branch":"main","description":"Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.","license":"MIT","created_at":"2026-10-14T19:08:14Z","source":"https://api.github.com/repos/EL4CTEO/blender-skills","first_observed_at_utc":"2026-10-23T00:33:15Z","observed_at_utc":"2026-12-23T00:33:04.795Z","previous_observed_at_utc":"2026-12-22T00:35:41.807Z","default_branch_head":"04fbfe6f4e93a9c9df623144e4ba64e43645a58b","default_branch_head_date":"2026-12-22T22:58:46Z","previous_default_branch_head":"164b01d081a3a45920402b527c0dddb4b02a3b14","default_branch_changed":true},"pbakaus/impeccable":{"repo":"pbakaus/impeccable","url":"https://github.com/pbakaus/impeccable","stars":129746,"delta":458,"forks":7932,"pushed_at":"2026-12-22T20:15:44Z","previous_pushed_at":"2026-12-22T00:32:34Z","archived":false,"default_branch":"main","description":"The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.","license":"Apache-2.0","created_at":"2025-11-16T01:52:04Z","source":"https://api.github.com/repos/pbakaus/impeccable","first_observed_at_utc":"2026-11-11T03:11:41.466Z","observed_at_utc":"2026-12-23T00:33:08.921Z","previous_observed_at_utc":"2026-12-22T00:35:41.834Z","default_branch_head":"e5dff61ece40654c2c8e7eb0b8149eab3c3b25f7","default_branch_head_date":"2026-12-22T15:06:33Z","previous_default_branch_head":"35cf55106e7a333983e35a28f80ba2790a7f24b8","default_branch_changed":true},"skulitom/Pixelbolt":{"repo":"skulitom/Pixelbolt","url":"https://github.com/skulitom/Pixelbolt","stars":194,"delta":1,"forks":15,"pushed_at":"2026-12-22T18:20:03Z","previous_pushed_at":"2026-12-19T09:23:27Z","archived":false,"default_branch":"main","description":"Agent-first pixel art and animation toolkit. JSON recipes to PNG, APNG and sprite atlases via CLI, MCP server and local studio. Zero dependencies. MIT.","license":"MIT","created_at":"2026-09-27T00:00:46Z","source":"https://api.github.com/repos/skulitom/Pixelbolt","first_observed_at_utc":"2026-12-12T00:32:40.938Z","observed_at_utc":"2026-12-23T00:33:13.881Z","previous_observed_at_utc":"2026-12-22T00:35:41.863Z","default_branch_head":"44357f5ed80ace13b0c2bdcb5688fe55fae615b5","default_branch_head_date":"2026-12-22T18:19:59Z","previous_default_branch_head":"d5f21edf1f062ae8ed5c1e955c631f8f8a2f5106","default_branch_changed":true}};
+export function applyDecember23Updates(articles){for(const [slug,repo,path,text] of updates){const a=articles.find(a=>a.slug===slug||a.repo===repo);if(!a)throw Error(repo);const h=heads[repo];a.update=(a.update?a.update+'\n\n':'')+'2026-12-23：'+text;a.updated='2026-12-23';a.source='https://github.com/'+repo+'/blob/'+h.default_branch_head+'/README.md';a.skill='https://github.com/'+repo+'/blob/'+h.default_branch_head+'/'+path;a.extraSource='https://github.com/'+repo+'/compare/'+h.previous_default_branch_head+'...'+h.default_branch_head;a.extraSourceLabel='本次核實的預設分支差異';}}
+
