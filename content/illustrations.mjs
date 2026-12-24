@@ -1,5 +1,6 @@
 // Editorial diagrams explain capabilities; they are not generated project results.
 export const illustrations = {
+"nb3-pixel-character-craft":{stages:[["character","確認角色與物種"],["frames","姿勢參照與試作"],["sprites","拆格與遊戲交付"]],summary:"先確認造型與代表方向，再製作並整理多方向精靈表；本站功能示意，非作者作品或實測。"},
 "vivid-illustration":{stages:[["document","真實資料與物件關係"],["flowchart","依內容選圖與改編"],["documents","檢查與可編輯交付"]],summary:"資料走圖表、關係走架構圖，核對後交付可修改的圖件；本站功能示意，非作者作品或實測。"},
 "linejig":{stages:[["concept","訊息與重點零件"],["mesh","建立立體線條物件"],["prototype","互動與手機檢查"]],summary:"用程式製作可回應游標的 3D 線條插畫；本站功能示意，非作者作品或實測。"},
 "spotkit":{stages:[["concept","功能與視覺關係"],["prototype","選構圖與統一規格"],["frames","檢查並交付 SVG"]],summary:"由功能描述製作一致的向量插畫；本站功能示意，非作者成果或實測。"},

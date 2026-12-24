@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-11-17",
-    "version": "1.0",
-    "slugs": [
-      "arjun-blender-skills",
-      "aseprite-ai-artist",
-      "logo-design",
-      "rossark-motion",
-      "meshy-3d-agent"
-    ]
-  },
-  {
     "date": "2026-11-18",
     "version": "1.0",
     "slugs": [
@@ -327,6 +316,17 @@
       "pixelcore",
       "blender-procedural-animation",
       "vivid-illustration"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "version": "1.0",
+    "slugs": [
+      "ui-ux-pro-max",
+      "nb3-pixel-character-craft",
+      "impeccable",
+      "geomeshy",
+      "inkworks"
     ]
   }
 ]

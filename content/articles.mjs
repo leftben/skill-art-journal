@@ -671,3 +671,8 @@ import {newArticles as december23Articles} from './new-2026-12-23.mjs';
 articles.unshift(...december23Articles);
 import {applyDecember23Updates} from './updates-2026-12-23.mjs';
 applyDecember23Updates(articles);
+import {newArticles as december24Articles} from './new-2026-12-24.mjs';
+articles.unshift(...december24Articles);
+import {applyDecember24Updates} from './updates-2026-12-24.mjs';
+applyDecember24Updates(articles);
+assetSources.push({"file":"nb3-quad-pets.gif","repo":"cayden970207/nb3-pixel-character-craft","url":"https://raw.githubusercontent.com/cayden970207/nb3-pixel-character-craft/519beae0b306bdc26e19b371b8ad16fd8456d641/samples/gifs/demo_quad_pets_showcase.gif","title":"cayden970207／NB3 Pixel Character Craft 作者三種四足像素寵物動作示例，samples/ 採 CC0-1.0；非本站生成或實測","license":"CC0-1.0"});
