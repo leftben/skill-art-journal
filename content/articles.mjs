@@ -676,3 +676,9 @@ articles.unshift(...december24Articles);
 import {applyDecember24Updates} from './updates-2026-12-24.mjs';
 applyDecember24Updates(articles);
 assetSources.push({"file":"nb3-quad-pets.gif","repo":"cayden970207/nb3-pixel-character-craft","url":"https://raw.githubusercontent.com/cayden970207/nb3-pixel-character-craft/519beae0b306bdc26e19b371b8ad16fd8456d641/samples/gifs/demo_quad_pets_showcase.gif","title":"cayden970207／NB3 Pixel Character Craft 作者三種四足像素寵物動作示例，samples/ 採 CC0-1.0；非本站生成或實測","license":"CC0-1.0"});
+
+import {newArticles as december25Articles} from './new-2026-12-25.mjs';
+articles.unshift(...december25Articles);
+import {applyDecember25Updates} from './updates-2026-12-25.mjs';
+applyDecember25Updates(articles);
+assetSources.push({"file":"blender-anything-examples.jpg","repo":"TiElixir/blender-anything","url":"https://raw.githubusercontent.com/TiElixir/blender-anything/6b7f37916a9d6ca59ec1fb385ed9f99f24a19459/docs/assets/examples.jpg","title":"BLENDER-ANYTHING contributors 原作者兩個合成測試場景，每組左為原測試影片、右為重建，MIT；非實拍或本站測試","license":"MIT"});

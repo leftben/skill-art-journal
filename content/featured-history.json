@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-11-18",
-    "version": "1.0",
-    "slugs": [
-      "blender-agent-skills",
-      "claude-animation-skills",
-      "diorama",
-      "pixelfx",
-      "ink-film"
-    ]
-  },
-  {
     "date": "2026-11-19",
     "version": "1.0",
     "slugs": [
@@ -327,6 +316,17 @@
       "impeccable",
       "geomeshy",
       "inkworks"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "version": "1.0",
+    "slugs": [
+      "nb3-pixel-character-craft",
+      "pixel2motion",
+      "blender-anything",
+      "sprite-gen",
+      "blender-agent-skills"
     ]
   }
 ]
