@@ -1,0 +1,29 @@
+MIT License
+
+Copyright (c) 2026 pkid9212
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Source repository: https://github.com/pkid9212/pixelbanana-skills
+Pinned LICENSE: https://github.com/pkid9212/pixelbanana-skills/blob/ee772464eb9613e5959b90319d8e694ddd91b6a6/LICENSE
+Image: https://github.com/pkid9212/pixelbanana-skills/blob/ee772464eb9613e5959b90319d8e694ddd91b6a6/docs/bow/bow_128.png
+Image Git blob: 3c33d01e03a0aede1029faba6e51558da7d2855a
+README labels this sample series as generated with Gemini for pixelbanana. This 128-cell sample is preserved unchanged. Root MIT has no separate media exclusion in the inspected tree. Not generated or tested by Skill Art Journal.
+Verified 2026-12-26 Asia/Taipei.
+

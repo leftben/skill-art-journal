@@ -682,3 +682,9 @@ articles.unshift(...december25Articles);
 import {applyDecember25Updates} from './updates-2026-12-25.mjs';
 applyDecember25Updates(articles);
 assetSources.push({"file":"blender-anything-examples.jpg","repo":"TiElixir/blender-anything","url":"https://raw.githubusercontent.com/TiElixir/blender-anything/6b7f37916a9d6ca59ec1fb385ed9f99f24a19459/docs/assets/examples.jpg","title":"BLENDER-ANYTHING contributors 原作者兩個合成測試場景，每組左為原測試影片、右為重建，MIT；非實拍或本站測試","license":"MIT"});
+
+import {newArticles as december26Articles} from './new-2026-12-26.mjs';
+articles.unshift(...december26Articles);
+import {applyDecember26Updates} from './updates-2026-12-26.mjs';
+applyDecember26Updates(articles);
+assetSources.push({"file":"pixelbanana-bow-128.png","repo":"pkid9212/pixelbanana-skills","url":"https://raw.githubusercontent.com/pkid9212/pixelbanana-skills/ee772464eb9613e5959b90319d8e694ddd91b6a6/docs/bow/bow_128.png","title":"pkid9212／Pixelbanana 原作者 README 的 128 格弓箭示例，由 Gemini 生成，MIT；非本站生成或實測","license":"MIT"});

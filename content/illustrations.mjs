@@ -1,5 +1,6 @@
 // Editorial diagrams explain capabilities; they are not generated project results.
 export const illustrations = {
+"pixelbanana":{stages:[["palette","格紙與原創內容"],["pixels","生成後逐格讀回"],["sprites","檢查並交付圖集"]],summary:"用格線引導生成，再檢查像素與角色動作；本站功能示意，非作者成果或實測。"},
 "blender-anything":{stages:[["frames","影片與已知尺寸"],["mesh","解算鏡頭與重建"],["documents","比較圖與證據表"]],summary:"依影片量測並建立可修改場景，區分量到與猜測之處；本站功能示意，非作者成果或實測。"},
 "nb3-pixel-character-craft":{stages:[["character","確認角色與物種"],["frames","姿勢參照與試作"],["sprites","拆格與遊戲交付"]],summary:"先確認造型與代表方向，再製作並整理多方向精靈表；本站功能示意，非作者作品或實測。"},
 "vivid-illustration":{stages:[["document","真實資料與物件關係"],["flowchart","依內容選圖與改編"],["documents","檢查與可編輯交付"]],summary:"資料走圖表、關係走架構圖，核對後交付可修改的圖件；本站功能示意，非作者作品或實測。"},
