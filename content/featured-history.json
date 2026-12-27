@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-11-20",
-    "version": "1.0",
-    "slugs": [
-      "ui-ux-pro-max",
-      "claude-blender-films",
-      "blender-agent-skills",
-      "diagram-design",
-      "mengto-illustration"
-    ]
-  },
-  {
     "date": "2026-11-23",
     "version": "1.0",
     "slugs": [
@@ -327,6 +316,17 @@
       "blender-agent-skills",
       "claude-drawing",
       "spritecast"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "version": "1.0",
+    "slugs": [
+      "sprite-stacking",
+      "diagram-design",
+      "paper-terrain",
+      "comfyui-mcp",
+      "arjun-blender-skills"
     ]
   }
 ]

@@ -688,3 +688,8 @@ articles.unshift(...december26Articles);
 import {applyDecember26Updates} from './updates-2026-12-26.mjs';
 applyDecember26Updates(articles);
 assetSources.push({"file":"pixelbanana-bow-128.png","repo":"pkid9212/pixelbanana-skills","url":"https://raw.githubusercontent.com/pkid9212/pixelbanana-skills/ee772464eb9613e5959b90319d8e694ddd91b6a6/docs/bow/bow_128.png","title":"pkid9212／Pixelbanana 原作者 README 的 128 格弓箭示例，由 Gemini 生成，MIT；非本站生成或實測","license":"MIT"});
+import {newArticles as december27Articles} from './new-2026-12-27.mjs';
+articles.unshift(...december27Articles);
+import {applyDecember27Updates} from './updates-2026-12-27.mjs';
+applyDecember27Updates(articles);
+assetSources.push({file:'paper-terrain-westport.jpg',repo:'alexanderchen/paper-terrain',url:'https://raw.githubusercontent.com/alexanderchen/paper-terrain/56717e29ea239ed4023925a077abd2ea233b0cb1/docs/previews/westport-ma.jpg',title:'Alexander Chen／Paper Terrain 原作者 Westport, MA 歷史地圖立體預覽；MIT，底圖與高程來源 USGS；非本站生成或實測',license:'MIT'});

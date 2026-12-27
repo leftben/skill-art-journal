@@ -1,5 +1,6 @@
 // Editorial diagrams explain capabilities; they are not generated project results.
 export const illustrations = {
+'paper-terrain':{stages:[['document','核對地圖與地標'],['landscape','疊合地形與年代'],['prototype','互動導覽與短片']],summary:'以公開地圖與高程編排地方故事，查證後呈現互動地景；本站功能示意，非作者成果或實測。'},
 "pixelbanana":{stages:[["palette","格紙與原創內容"],["pixels","生成後逐格讀回"],["sprites","檢查並交付圖集"]],summary:"用格線引導生成，再檢查像素與角色動作；本站功能示意，非作者成果或實測。"},
 "blender-anything":{stages:[["frames","影片與已知尺寸"],["mesh","解算鏡頭與重建"],["documents","比較圖與證據表"]],summary:"依影片量測並建立可修改場景，區分量到與猜測之處；本站功能示意，非作者成果或實測。"},
 "nb3-pixel-character-craft":{stages:[["character","確認角色與物種"],["frames","姿勢參照與試作"],["sprites","拆格與遊戲交付"]],summary:"先確認造型與代表方向，再製作並整理多方向精靈表；本站功能示意，非作者作品或實測。"},
