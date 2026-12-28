@@ -693,3 +693,8 @@ articles.unshift(...december27Articles);
 import {applyDecember27Updates} from './updates-2026-12-27.mjs';
 applyDecember27Updates(articles);
 assetSources.push({file:'paper-terrain-westport.jpg',repo:'alexanderchen/paper-terrain',url:'https://raw.githubusercontent.com/alexanderchen/paper-terrain/56717e29ea239ed4023925a077abd2ea233b0cb1/docs/previews/westport-ma.jpg',title:'Alexander Chen／Paper Terrain 原作者 Westport, MA 歷史地圖立體預覽；MIT，底圖與高程來源 USGS；非本站生成或實測',license:'MIT'});
+
+import {newArticles as december28Articles} from './new-2026-12-28.mjs';
+articles.unshift(...december28Articles);
+import {applyDecember28Updates} from './updates-2026-12-28.mjs';
+applyDecember28Updates(articles);

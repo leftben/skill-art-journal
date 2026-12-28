@@ -1,5 +1,6 @@
 // Editorial diagrams explain capabilities; they are not generated project results.
 export const illustrations = {
+'scroll-world':{stages:[['storyboard','品牌故事與預算'],['frames','場景運鏡與接縫'],['prototype','捲動頁面與手機檢查']],summary:'先製作連續影片，再用捲動控制播放；本站功能示意，非作者成果或實測。'},
 'paper-terrain':{stages:[['document','核對地圖與地標'],['landscape','疊合地形與年代'],['prototype','互動導覽與短片']],summary:'以公開地圖與高程編排地方故事，查證後呈現互動地景；本站功能示意，非作者成果或實測。'},
 "pixelbanana":{stages:[["palette","格紙與原創內容"],["pixels","生成後逐格讀回"],["sprites","檢查並交付圖集"]],summary:"用格線引導生成，再檢查像素與角色動作；本站功能示意，非作者成果或實測。"},
 "blender-anything":{stages:[["frames","影片與已知尺寸"],["mesh","解算鏡頭與重建"],["documents","比較圖與證據表"]],summary:"依影片量測並建立可修改場景，區分量到與猜測之處；本站功能示意，非作者成果或實測。"},
