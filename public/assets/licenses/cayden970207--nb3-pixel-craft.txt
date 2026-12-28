@@ -60,4 +60,3 @@ PART 3: SISTER SKILLS (skills/)
 
 Every folder in skills/ carries its own LICENSE file with the same split:
 pictures CC0 1.0 Universal, code and documentation MIT License.
-

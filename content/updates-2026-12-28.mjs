@@ -76,4 +76,3 @@ export function applyDecember28Updates(articles){
  nb.outputs='角色透明 PNG 精靈表、方向與品質資料，換裝衣物層／動作 JSON，道具 PNG 與錨點；程序場景另有網頁、深度及可行走地面資料，供對應引擎整合。紙娃娃目前沒有躺姿，原角色睡覺動作不能直接套成換裝版。';
  const scenario=articles.find(a=>a.slug==='scenario-skills');scenario.process+=' Photoshop 專家家族另有合成、局部生成、主視覺、產品展示、遊戲美術與放大修復流程；在原稿副本操作、保留圖層，再檢查遮罩和交付色域。';scenario.requirements+=' Photoshop 家族要求 macOS、Photoshop 2026／2027、Python／Pillow，生成另需 Scenario MCP 或 Photoshop 外掛的本機伺服器；不是 Windows 通用自動化承諾。';scenario.costs+=' Photoshop 訂閱與本機助手另計，純本機腳本不一定消耗 Scenario CU，生成與修復等雲端步驟則需逐段報價。';
 }
-
