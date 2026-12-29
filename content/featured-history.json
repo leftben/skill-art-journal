@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-11-24",
-    "version": "1.0",
-    "slugs": [
-      "sprite-stacking",
-      "baoyu-skills",
-      "anidoodle",
-      "codixel",
-      "image-to-sculpt"
-    ]
-  },
-  {
     "date": "2026-11-25",
     "version": "1.0",
     "slugs": [
@@ -327,6 +316,17 @@
       "diagram-design",
       "taste-skill",
       "scroll-world"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "version": "1.0",
+    "slugs": [
+      "aseprite-ai-artist",
+      "brand-system",
+      "procedural-art",
+      "papercraft",
+      "blender-anything"
     ]
   }
 ]
