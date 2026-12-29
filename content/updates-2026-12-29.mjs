@@ -89,6 +89,10 @@ const updates=[
   }
 ];
 export function applyDecember29Updates(articles){
+ const currentProc=articles.find(a=>a.slug==='procedural-art');
+ currentProc.dek='五種繪畫流程，把山形、色塊與筆觸交給程式；可做版畫、油畫、網頁風景或一筆完成的畫。';
+ currentProc.intro='Procedural Art 讓 AI 助手寫出會畫畫的程式。你可以從真實高程資料製作木刻風山景，先安排街道與色塊再模擬油彩筆觸，或逐點規劃一條不抬筆的線。它現在包含地形藝術、寫實、繪畫、Canvas 與一筆畫五份真正的 Skill，各有工具與限制。';
+ currentProc.process+=' 一筆畫另外先規劃連續路徑，再逐點寫入位置、筆寬與壓力，選一種媒材反覆看草圖；檢查無斷點後才製作運筆影片。';
  for(const u of updates){const a=articles.find(a=>a.slug===u.slug);if(!a)throw Error(u.slug);a.update=(a.update?a.update+'\n\n':'')+'2026-12-29：'+u.text;a.updated='2026-12-29';a.source=`https://github.com/${u.repo}/blob/${u.head}/README.md`;a.skill=`https://github.com/${u.repo}/blob/${u.head}/${u.skillPath}`;a.extraSource=`https://github.com/${u.repo}/compare/${u.previous}...${u.head}`;a.extraSourceLabel='本次核實的預設分支差異';}
  const proc=articles.find(a=>a.slug==='procedural-art');proc.kind='五項 Skill 合集';proc.requirements+=' 一筆畫路線另需 cc／gcc／clang 其中一種 C 編譯器，首次使用會編譯媒材引擎。';proc.outputs+=' 一筆畫另交付可編修 .stroke 點位、直式成圖與運筆過程影片。';
  const blender=articles.find(a=>a.slug==='blender-procedural-animation');blender.kind='13 類 Skill 合集';blender.requirements+=' 表情與角色量測工具另用 NumPy／SciPy／Pillow；可用自備三視圖，生成參考板是另選服務。';
