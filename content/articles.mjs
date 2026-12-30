@@ -704,3 +704,7 @@ articles.unshift(...december29Articles);
 import {applyDecember29Updates} from './updates-2026-12-29.mjs';
 applyDecember29Updates(articles);
 assetSources.push({"file":"brand-system-brand-lock.png","repo":"amirmushichge/brand-system-skill","url":"https://raw.githubusercontent.com/amirmushichge/brand-system-skill/7ba851086f491beca840d93d0339d0ec7b36e9c0/assets/brand-lock.png","title":"Amir Mushich／Lovart Brand System Skill 原作者 Brand Lock 流程圖，CC BY 4.0；保留原圖未修改，非生成品牌成品或本站實測","license":"CC BY 4.0"});
+import {newArticles as december30Articles} from './new-2026-12-30.mjs';
+articles.unshift(...december30Articles);
+import {applyDecember30Updates} from './updates-2026-12-30.mjs';
+applyDecember30Updates(articles);

@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-11-25",
-    "version": "1.0",
-    "slugs": [
-      "aseprite-ai-artist",
-      "cc-blender-skill",
-      "claude-animation-skills",
-      "arjun-blender-skills",
-      "mengto-illustration"
-    ]
-  },
-  {
     "date": "2026-11-26",
     "version": "1.0",
     "slugs": [
@@ -327,6 +316,17 @@
       "procedural-art",
       "papercraft",
       "blender-anything"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "version": "1.0",
+    "slugs": [
+      "geomeshy",
+      "nb3-pixel-character-craft",
+      "mengto-illustration",
+      "pixelbolt",
+      "hue"
     ]
   }
 ]

@@ -1,5 +1,6 @@
 // Editorial diagrams explain capabilities; they are not generated project results.
 export const illustrations = {
+  'hue':{stages:[['brief','分析自己的品牌'],['brand','確認可重用規範'],['prototype','跨頁預覽與檢查']],summary:'從品牌資料整理可重用設計規範，再以示例頁檢查一致性；本站功能示意，非作者成果或實測。'},
   'brand-system':{stages:[['brief','確認需求與參考'],['brand','鎖定品牌規則'],['designboard','系列視覺與檢查']],summary:'先確認品牌基準與參考分工，再延伸系列提案並審查一致性；本站功能示意，非作者成品。'},
 'scroll-world':{stages:[['storyboard','品牌故事與預算'],['frames','場景運鏡與接縫'],['prototype','捲動頁面與手機檢查']],summary:'先製作連續影片，再用捲動控制播放；本站功能示意，非作者成果或實測。'},
 'paper-terrain':{stages:[['document','核對地圖與地標'],['landscape','疊合地形與年代'],['prototype','互動導覽與短片']],summary:'以公開地圖與高程編排地方故事，查證後呈現互動地景；本站功能示意，非作者成果或實測。'},
