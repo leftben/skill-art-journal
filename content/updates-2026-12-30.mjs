@@ -85,4 +85,3 @@ export function applyDecember30Updates(articles) {
  const mesh=articles.find(a=>a.slug==='meshy-3d-agent');mesh.outputs+=' 託管工具產生的模型也應保存為本機檔案，回報實際路徑；角色動作先核對骨架與功能相容性。';
  const nb=articles.find(a=>a.slug==='nb3-pixel-character-craft');nb.process+=' 想做有生活動作的寵物時，道具指南另有自由設計、真實尺寸、姿勢圖、字母像素編修與補腿流程；每一步需看圖再繼續。';
 }
-
