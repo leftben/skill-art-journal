@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-11-26",
-    "version": "1.0",
-    "slugs": [
-      "pixelfx",
-      "claude-animation-skills",
-      "sprite-stacking",
-      "logo-design",
-      "orange-line-illustration"
-    ]
-  },
-  {
     "date": "2026-11-30",
     "version": "1.0",
     "slugs": [
@@ -327,6 +316,17 @@
       "mengto-illustration",
       "pixelbolt",
       "hue"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "version": "1.0",
+    "slugs": [
+      "iart-motion-design",
+      "claude-animation-skills",
+      "arjun-blender-skills",
+      "claude-blender-films",
+      "wet-pixels"
     ]
   }
 ]

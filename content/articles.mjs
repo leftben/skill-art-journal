@@ -708,3 +708,8 @@ import {newArticles as december30Articles} from './new-2026-12-30.mjs';
 articles.unshift(...december30Articles);
 import {applyDecember30Updates} from './updates-2026-12-30.mjs';
 applyDecember30Updates(articles);
+
+import {newArticles as december31Articles} from './new-2026-12-31.mjs';
+articles.unshift(...december31Articles);
+import {applyDecember31Updates} from './updates-2026-12-31.mjs';
+applyDecember31Updates(articles);
