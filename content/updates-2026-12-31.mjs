@@ -70,4 +70,3 @@ export function applyDecember31Updates(articles) {
  geo.outputs+=' 新人形路線可交付骨架、權重及表情變形；CPU anime 舞台可輸出靜態圖或無聲分鏡短片，舞台火焰等效果不等於引擎可用的 GLB 效果。';
  const nb=articles.find(a=>a.slug==='nb3-pixel-character-craft');nb.process+=' 場景另有逐視窗繪製的平面路線，先定空間與互動物件，再分波完成地面、分層物件和小物，生成前後都檢查像素格線。';
 }
-

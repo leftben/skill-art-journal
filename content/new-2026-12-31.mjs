@@ -24,4 +24,3 @@ export const newArticles = [
     "extraSourceLabel": "作者展示作品的獨立權利與第三方聲明"
   }
 ];
-

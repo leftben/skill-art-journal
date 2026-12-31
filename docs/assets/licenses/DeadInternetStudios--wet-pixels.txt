@@ -55,4 +55,3 @@ files. Preserve the relevant credits and source records in your private working 
 The first room example draws its own art from source. An HTML file created by the exporter embeds the local Godot Web runtime and its notices. Press **?** in the player to read them. Artwork credits stay with the author.
 
 The MIT license covers the software and its documentation. The studio films, stills, preview animations and brand artwork remain separate. Please ask before reusing them in a game or another project. Using Wet Pixels does not give the project any rights to your own artwork.
-
