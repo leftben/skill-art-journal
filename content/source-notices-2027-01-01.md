@@ -5,4 +5,3 @@ Blender to Web：README Credits and licence 明確將 authored skills, scripts, 
 NB3 新增 samples/game/ 圖片仍保留作者遊戲權利，不下載、不複製，文章沿用既有已核對 CC0 寵物示例。其他舊文章圖片與授權維持原紀錄。
 
 核對 https://github.com/cth9191/blender-to-web/blob/23c7eebd0b5b8d4ea537b1492a5c4a9c7f304470/README.md 與同 SHA LICENSE、tree。
-

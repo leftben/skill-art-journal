@@ -80,4 +80,3 @@ export function applyJanuary1Updates(articles){
  geo.outputs=geo.outputs.replace('PBR 材質庫與 bake 是不同路線，bake／build_skin 目前忽略 TEXTURES，曲面投射仍可能有接縫。','bake 現可將 TEXTURES 材質庫烘入 atlas，build_skin 仍忽略；曲面投射與 UV 密度仍需檢查。');
  geo.outputs+=' 新版另可輸出 ORM／發光圖、HDR 靜態光照圖和預乘光線 GLB；HDR 與預乘光線檔不能當成可自由換燈的相同結果。';
 }
-
