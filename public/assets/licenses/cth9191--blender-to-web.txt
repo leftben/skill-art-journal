@@ -1,0 +1,27 @@
+MIT License
+
+Copyright (c) 2026 Chase AI
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Source: https://github.com/cth9191/blender-to-web/blob/23c7eebd0b5b8d4ea537b1492a5c4a9c7f304470/LICENSE
+Image: https://raw.githubusercontent.com/cth9191/blender-to-web/23c7eebd0b5b8d4ea537b1492a5c4a9c7f304470/docs/img/web-compare.jpg
+README Credits and licence explicitly includes authored skills, scripts, examples and images under MIT. Image retained unmodified; author comparison, not a journal test.
+Verified: 2027-01-01 Asia/Taipei
+

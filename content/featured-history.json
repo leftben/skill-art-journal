@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-11-30",
-    "version": "1.0",
-    "slugs": [
-      "blender-agent-skills",
-      "diagram-design",
-      "impeccable",
-      "ui-ux-pro-max",
-      "pixelfx-godot"
-    ]
-  },
-  {
     "date": "2026-12-01",
     "version": "1.0",
     "slugs": [
@@ -327,6 +316,17 @@
       "arjun-blender-skills",
       "claude-blender-films",
       "wet-pixels"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "version": "1.0",
+    "slugs": [
+      "brand-identity",
+      "blender-to-web",
+      "blender-procedural-animation",
+      "impeccable",
+      "ui-ux-pro-max"
     ]
   }
 ]

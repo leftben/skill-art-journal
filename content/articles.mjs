@@ -713,3 +713,9 @@ import {newArticles as december31Articles} from './new-2026-12-31.mjs';
 articles.unshift(...december31Articles);
 import {applyDecember31Updates} from './updates-2026-12-31.mjs';
 applyDecember31Updates(articles);
+
+import {newArticles as january1Articles} from './new-2027-01-01.mjs';
+articles.unshift(...january1Articles);
+import {applyJanuary1Updates} from './updates-2027-01-01.mjs';
+applyJanuary1Updates(articles);
+assetSources.push({"file":"blender-to-web-compare.jpg","repo":"cth9191/blender-to-web","url":"https://raw.githubusercontent.com/cth9191/blender-to-web/23c7eebd0b5b8d4ea537b1492a5c4a9c7f304470/docs/img/web-compare.jpg","title":"Chase AI 原作者引擎比較圖：Blender 原模型、166 萬三角面網頁版、32.8 萬三角面降級版；MIT，非本誌實測","license":"MIT"});
