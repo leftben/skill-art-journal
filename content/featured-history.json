@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-12-01",
-    "version": "1.0",
-    "slugs": [
-      "blender-agent-skills",
-      "sprite-gen",
-      "creator-generalist",
-      "claude-drawing",
-      "svg-skills"
-    ]
-  },
-  {
     "date": "2026-12-02",
     "version": "1.0",
     "slugs": [
@@ -327,6 +316,17 @@
       "blender-procedural-animation",
       "impeccable",
       "ui-ux-pro-max"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "version": "1.0",
+    "slugs": [
+      "geomeshy",
+      "ian-xiaohei-scenes",
+      "sprite-gen",
+      "nb3-pixel-character-craft",
+      "blender-agent-skills"
     ]
   }
 ]

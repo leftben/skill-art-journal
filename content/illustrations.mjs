@@ -1,5 +1,6 @@
 // Editorial diagrams explain capabilities; they are not generated project results.
 export const illustrations = {
+  'ian-xiaohei-scenes':{stages:[['document','讀懂文章的處境'],['concept','物件與一個核心動作'],['frames','逐張看圖與短字檢查']],summary:'把正文轉為物件與角色互動的配圖，逐張檢查後交付；本站功能示意，非作者成果或實測。'},
   'blender-to-web':{stages:[['mesh','量測自有模型與分件'],['material','烘焙材質與對照'],['prototype','互動網頁與手機降級']],summary:'整理可識別部件與材質，比較原模型後交付互動網頁；本站功能示意，非作者成果或實測。'},
   'wet-pixels':{stages:[['pixels','自己的像素與逐格時序'],['frames','腳底與道具對位檢查'],['landscape','圖集或燈光雨雪舞台']],summary:'保留像素尺寸與時序，檢查角色對位，再輸出圖集或 Godot 舞台；本站功能示意，非作者成果或實測。'},
   'hue':{stages:[['brief','分析自己的品牌'],['brand','確認可重用規範'],['prototype','跨頁預覽與檢查']],summary:'從品牌資料整理可重用設計規範，再以示例頁檢查一致性；本站功能示意，非作者成果或實測。'},

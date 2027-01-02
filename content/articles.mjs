@@ -719,3 +719,9 @@ articles.unshift(...january1Articles);
 import {applyJanuary1Updates} from './updates-2027-01-01.mjs';
 applyJanuary1Updates(articles);
 assetSources.push({"file":"blender-to-web-compare.jpg","repo":"cth9191/blender-to-web","url":"https://raw.githubusercontent.com/cth9191/blender-to-web/23c7eebd0b5b8d4ea537b1492a5c4a9c7f304470/docs/img/web-compare.jpg","title":"Chase AI 原作者引擎比較圖：Blender 原模型、166 萬三角面網頁版、32.8 萬三角面降級版；MIT，非本誌實測","license":"MIT"});
+
+import {newArticles as january2Articles} from './new-2027-01-02.mjs';
+articles.unshift(...january2Articles);
+import {applyJanuary2Updates} from './updates-2027-01-02.mjs';
+applyJanuary2Updates(articles);
+assetSources.push({"file":"ian-xiaohei-scenes-overload.png","repo":"helloianneo/ian-xiaohei-scenes","url":"https://raw.githubusercontent.com/helloianneo/ian-xiaohei-scenes/32ad120ca50d7ab1395170801cb4888c1d5f779c/examples/images/02-message-overload.png","noticeURL":"https://raw.githubusercontent.com/helloianneo/ian-xiaohei-scenes/32ad120ca50d7ab1395170801cb4888c1d5f779c/NOTICE.md","title":"Ian／Ian Xiaohei Scenes 作者的訊息過載範例，由 Ian 生成並作為技能母版；MIT 及 NOTICE，原樣引用，非本誌實測","license":"MIT"});
